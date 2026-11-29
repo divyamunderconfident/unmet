@@ -1363,5 +1363,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50675467"
+ },
+ {
+  "author": "notnullorvoid",
+  "author_url": "https://news.ycombinator.com/user?id=notnullorvoid",
+  "created_at": 1795880938,
+  "id": "hn:50678838",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Alternative to Audible download option",
+  "quote": "I wish there was an alternative, but many of the books I want are audible exclusives. Buying hard copies or epub elsewhere then pirating the audio could mean narrators and audio production team don't get a cut.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50678838"
  }
 ]

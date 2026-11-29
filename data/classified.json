@@ -1235,6 +1235,18 @@
   "pay_signal": false,
   "problem": "Android app for Cook Like a Scientist"
  },
+ "hn:50678838": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Alternative to Audible download option"
+ },
+ "hn:50679625": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
