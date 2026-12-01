@@ -1376,5 +1376,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50678838"
+ },
+ {
+  "author": "nylonstrung",
+  "author_url": "https://news.ycombinator.com/user?id=nylonstrung",
+  "created_at": 1796117090,
+  "id": "hn:50712650",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "General GPU offerings without dedicated servers",
+  "quote": "This is dope but I wish there was more in the way of general GPU offerings (without dedicated servers) as opposed to inference of specific models. The foundational layer is more interesting to me than this use case",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50712650"
  }
 ]

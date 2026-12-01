@@ -1253,6 +1253,42 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50703631": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50703767": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50707485": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50709987": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50712014": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50712650": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "General GPU offerings without dedicated servers"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
