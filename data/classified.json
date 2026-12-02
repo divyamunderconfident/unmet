@@ -1289,6 +1289,30 @@
   "pay_signal": false,
   "problem": "General GPU offerings without dedicated servers"
  },
+ "hn:50725928": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Tool to remove watermarking from AI-generated text"
+ },
+ "hn:50728533": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "Authoritative textbook on AI-driven software factories"
+ },
+ "hn:50728550": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Lack of mature, long-lived software factory product"
+ },
+ "hn:50733662": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
@@ -1330,6 +1354,12 @@
   "pain": 2,
   "pay_signal": false,
   "problem": "Implement gradient clipping with autograd.grad in PyTorch"
+ },
+ "se:stackoverflow:80019919": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
  },
  "se:superuser:1940686": {
   "is_need": true,

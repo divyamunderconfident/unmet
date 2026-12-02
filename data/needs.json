@@ -1389,5 +1389,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50712650"
+ },
+ {
+  "author": "reddmachine",
+  "author_url": "https://news.ycombinator.com/user?id=reddmachine",
+  "created_at": 1796193719,
+  "id": "hn:50725928",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Tool to remove watermarking from AI-generated text",
+  "quote": "Right? All the text seems so bloated and things look Claud-ish. I wish there was something that could remove watermarking.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50725928"
+ },
+ {
+  "author": "budman1",
+  "author_url": "https://news.ycombinator.com/user?id=budman1",
+  "created_at": 1796216625,
+  "id": "hn:50728533",
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "Authoritative textbook on AI-driven software factories",
+  "quote": "old guy speaking up here. i wish there was a text book on all this. that could be bought for about $100, and would be authoritative. why? i read hacker news. all code is written by AI. with 100's of agents working over night on a $10/year…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50728533"
+ },
+ {
+  "author": "williamdclt",
+  "author_url": "https://news.ycombinator.com/user?id=williamdclt",
+  "created_at": 1796216710,
+  "id": "hn:50728550",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Lack of mature, long-lived software factory product",
+  "quote": "Sure. A common discussion I have with other engineers is \"why is there no 'serious' software factory, seemingly little investment in a serious software factory product\": it's because evolution of AI these days is so fast that whatever you…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50728550"
  }
 ]

@@ -1,6 +1,31 @@
 {
  "problems": [
   {
+   "id": "6f4cf85a",
+   "last_seen": "2026-12-02T13:03:45Z",
+   "mentions": 1,
+   "name": "Missing authoritative textbook on AI‑driven software factories",
+   "pain": 2.0,
+   "pay_signal": true,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "budman1",
+     "author_url": "https://news.ycombinator.com/user?id=budman1",
+     "date": "2026-12-02T13:03:45Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "old guy speaking up here. i wish there was a text book on all this. that could be bought for about $100, and would be authoritative. why? i read hacker news. all code is written by AI. with 100's of agents working over night on a $10/year…",
+     "url": "https://news.ycombinator.com/item?id=50728533"
+    }
+   ],
+   "score": 2.939,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
+  },
+  {
    "id": "b3ac8b23",
    "last_seen": "2026-11-26T23:25:34Z",
    "mentions": 1,
@@ -19,11 +44,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 2.368,
+   "score": 2.231,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
   },
   {
    "id": "f69ea651",
@@ -44,11 +69,36 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 2.351,
+   "score": 2.214,
    "sources": [
     "hn"
    ],
    "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
+  },
+  {
+   "id": "9f3ba2cf",
+   "last_seen": "2026-12-02T13:05:10Z",
+   "mentions": 1,
+   "name": "No mature long‑lived software factory",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "williamdclt",
+     "author_url": "https://news.ycombinator.com/user?id=williamdclt",
+     "date": "2026-12-02T13:05:10Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Sure. A common discussion I have with other engineers is \"why is there no 'serious' software factory, seemingly little investment in a serious software factory product\": it's because evolution of AI these days is so fast that whatever you…",
+     "url": "https://news.ycombinator.com/item?id=50728550"
+    }
+   ],
+   "score": 1.96,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Developers need a reliable, long‑term software factory that can evolve with their projects, but existing solutions are either too new, lack sustained support, or fail to adapt to changing requirements."
   },
   {
    "id": "50d828dc",
@@ -69,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.965,
+   "score": 1.851,
    "sources": [
     "hn"
    ],
@@ -94,17 +144,17 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.716,
+   "score": 1.617,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited, or lack the convenience of Audible’s ecosystem."
+   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited in format, or lack reliable offline support."
   },
   {
    "id": "f7843cc2",
    "last_seen": "2026-11-11T22:46:05Z",
    "mentions": 1,
-   "name": "Automated fuel transfer pump and line",
+   "name": "Fuel pump and line for drum transport",
    "pain": 3.0,
    "pay_signal": true,
    "people": 1,
@@ -119,11 +169,11 @@
      "url": "https://news.ycombinator.com/item?id=50459926"
     }
    ],
-   "score": 1.688,
+   "score": 1.59,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a pump and line system to move fuel from drums to tanks without manual drum transport, but existing solutions require manual handling and are inefficient."
+   "summary": "Users need a pump and line to eliminate manual fuel drum transport, but existing solutions are either too bulky or cost-prohibitive."
   },
   {
    "id": "a5ae092a",
@@ -144,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50450531"
     }
    ],
-   "score": 1.635,
+   "score": 1.54,
    "sources": [
     "hn"
    ],
@@ -154,7 +204,7 @@
    "id": "db07bc53",
    "last_seen": "2026-11-10T19:57:39Z",
    "mentions": 1,
-   "name": "Starlink plan missing small customer features",
+   "name": "Starlink plan missing small‑customer features",
    "pain": 3.0,
    "pay_signal": true,
    "people": 1,
@@ -169,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50445475"
     }
    ],
-   "score": 1.597,
+   "score": 1.505,
    "sources": [
     "hn"
    ],
-   "summary": "Small customers want affordable, flexible plans with data caps and local support, but Starlink offers only high-cost, unlimited plans that don’t meet their budget or usage needs."
+   "summary": "Small customers want affordable, flexible plans with data caps and local support, but Starlink offers only high‑price, unlimited plans that don’t meet their needs."
   },
   {
    "id": "9c1283f4",
@@ -194,11 +244,11 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 1.447,
+   "score": 1.363,
    "sources": [
     "hn"
    ],
-   "summary": "Users need affordable, reliable private spectrum for long-range communications, but existing licensed or unlicensed bands are costly, congested, or limited in range."
+   "summary": "People need affordable, high-capacity, long-range wireless for private networks, but existing spectrum licensing and shared models are expensive, limited, and congested."
   },
   {
    "id": "d006b35c",
@@ -219,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 1.366,
+   "score": 1.287,
    "sources": [
     "hn"
    ],
@@ -244,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50618512"
     }
    ],
-   "score": 1.352,
+   "score": 1.274,
    "sources": [
     "hn"
    ],
@@ -254,7 +304,7 @@
    "id": "58359836",
    "last_seen": "2026-11-23T16:15:12Z",
    "mentions": 1,
-   "name": "Wine on Windows 7 desktop integration",
+   "name": "Wine desktop integration on Windows 7",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -269,11 +319,11 @@
      "url": "https://news.ycombinator.com/item?id=50614291"
     }
    ],
-   "score": 1.341,
+   "score": 1.263,
    "sources": [
     "hn"
    ],
-   "summary": "Users want Linux applications to run on Windows 7 with full desktop integration—file associations, start‑menu entries, and native look‑and‑feel—but existing Wine builds for Windows lack these features, leaving a fragmented experience."
+   "summary": "Users want Wine applications to behave like native Windows programs—showing proper icons, shortcuts, file associations, and context‑menu entries—but the current Wine integration on Windows 7 is incomplete, buggy, and lacks seamless shell integration."
   },
   {
    "id": "0ba58f66",
@@ -294,17 +344,17 @@
      "url": "https://stackoverflow.com/questions/80018002/how-to-use-autograd-grad-to-implement-gradient-clipping-in-pytorch"
     }
    ],
-   "score": 1.218,
+   "score": 1.148,
    "sources": [
     "se"
    ],
-   "summary": "Users need to clip gradients returned by autograd.grad, but existing clipping utilities only work on model parameters, leaving them unable to control gradient magnitude and risking exploding gradients."
+   "summary": "Users need to clip gradients returned by autograd.grad, but existing clipping utilities only work on model parameters, leaving them unable to control gradient magnitude and causing training instability."
   },
   {
    "id": "1338b293",
    "last_seen": "2026-11-20T17:34:20Z",
    "mentions": 1,
-   "name": "Block AI devices from using fridge Wi‑Fi",
+   "name": "Block AI devices from fridge Wi‑Fi",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -319,17 +369,17 @@
      "url": "https://news.ycombinator.com/item?id=50578616"
     }
    ],
-   "score": 1.159,
+   "score": 1.092,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a simple method to prevent AI boxes from accessing or disrupting their refrigerator’s Wi‑Fi network, but current routers and network controls lack the granularity to isolate or block these specific devices."
+   "summary": "Users want a simple method to prevent AI boxes from connecting to their fridge’s Wi‑Fi, but current routers lack fine‑grained device filtering or isolation to stop these devices from interfering."
   },
   {
    "id": "ef5ab511",
    "last_seen": "2026-11-20T02:22:53Z",
    "mentions": 1,
-   "name": "Private projects unavailable on free plan",
+   "name": "Private projects on OnShape free plan",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -344,11 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50569388"
     }
    ],
-   "score": 1.123,
+   "score": 1.058,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to keep their OnShape projects private, but the free plan only supports public projects, leaving them unable to protect sensitive designs."
+   "summary": "Users want to keep their CAD projects private, but the free OnShape plan only allows public projects, preventing confidential work."
   },
   {
    "id": "91162287",
@@ -369,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50565383"
     }
    ],
-   "score": 1.108,
+   "score": 1.044,
    "sources": [
     "hn"
    ],
@@ -394,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50559266"
     }
    ],
-   "score": 1.092,
+   "score": 1.028,
    "sources": [
     "hn"
    ],
@@ -419,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50556288"
     }
    ],
-   "score": 1.075,
+   "score": 1.013,
    "sources": [
     "hn"
    ],
@@ -444,69 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50549240"
     }
    ],
-   "score": 1.05,
+   "score": 0.989,
    "sources": [
     "hn"
    ],
    "summary": "Users need clearer, actionable instructions when SSH alerts them to a host key change, as current warnings are ambiguous and fail to explain how to verify and update the key safely."
-  },
-  {
-   "id": "70ba0502",
-   "last_seen": "2026-11-16T15:31:32Z",
-   "mentions": 1,
-   "name": "Provider-agnostic mini app library",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "anonyonoor",
-     "author_url": "https://news.ycombinator.com/user?id=anonyonoor",
-     "date": "2026-11-16T15:31:32Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…things are confined to the specific platform I used and usually the chats too. I wish there was a provider agnostic way to build and view mini apps anywhere (desktop and mobile).",
-     "url": "https://news.ycombinator.com/item?id=50518655"
-    }
-   ],
-   "score": 0.947,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Developers want a reusable mini‑app library that works across multiple AI providers for agent‑built applications, but current libraries are provider‑specific or lack the flexibility to integrate seamlessly."
-  },
-  {
-   "id": "5fdb0192",
-   "last_seen": "2026-11-07T20:12:34Z",
-   "mentions": 1,
-   "name": "Centralized processor die image database",
-   "pain": 2.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "source99",
-     "author_url": "https://news.ycombinator.com/user?id=source99",
-     "date": "2026-11-07T20:12:34Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I would pay for this as a high quality book. Ideally some info and detail about each processor. Anyone else?",
-     "url": "https://news.ycombinator.com/item?id=50407616"
-    }
-   ],
-   "score": 0.918,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a single, comprehensive source of processor die images and details, but existing resources are fragmented, outdated, or lack depth."
   }
  ],
  "stats": {
-  "needs_found": 107,
-  "needs_in_window": 42,
-  "posts_classified": 225,
-  "problems_in_window": 42
+  "needs_found": 110,
+  "needs_in_window": 43,
+  "posts_classified": 230,
+  "problems_in_window": 43
  },
- "updated_at": "2026-12-01T18:00:00Z",
+ "updated_at": "2026-12-02T23:00:00Z",
  "window_days": 30
 }
