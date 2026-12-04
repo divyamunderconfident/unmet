@@ -4,7 +4,7 @@
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Missing authoritative textbook on AI‑driven software factories",
+   "name": "Lack of authoritative AI software factory textbook",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -19,11 +19,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 2.939,
+   "score": 2.78,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
+   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
   },
   {
    "id": "b3ac8b23",
@@ -44,7 +44,7 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 2.231,
+   "score": 2.11,
    "sources": [
     "hn"
    ],
@@ -69,11 +69,61 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 2.214,
+   "score": 2.095,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
+  },
+  {
+   "id": "d2f917e2",
+   "last_seen": "2026-12-04T01:16:18Z",
+   "mentions": 1,
+   "name": "Enforce Yubikey authentication for protected hosts",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "martin82",
+     "author_url": "https://news.ycombinator.com/user?id=martin82",
+     "date": "2026-12-04T01:16:18Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I'm loving it so far but I wish there was some way to enforce Yubikey interactions when going into some hosts that I want especially protected.",
+     "url": "https://news.ycombinator.com/item?id=50755037"
+    }
+   ],
+   "score": 1.997,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
+  },
+  {
+   "id": "f3501e05",
+   "last_seen": "2026-12-03T14:55:48Z",
+   "mentions": 1,
+   "name": "Generate terrain maps from 2D plan language",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "jiggunjer",
+     "author_url": "https://news.ycombinator.com/user?id=jiggunjer",
+     "date": "2026-12-03T14:55:48Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Interesting applications for game design too perhaps. I was looking for a way to design terrain maps using a 2d plan language.",
+     "url": "https://news.ycombinator.com/item?id=50746641"
+    }
+   ],
+   "score": 1.955,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need to convert 2D plan language into detailed terrain maps, but existing tools either lack direct support for the language or produce low‑quality, non‑interactive outputs."
   },
   {
    "id": "9f3ba2cf",
@@ -94,7 +144,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.96,
+   "score": 1.853,
    "sources": [
     "hn"
    ],
@@ -119,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.851,
+   "score": 1.751,
    "sources": [
     "hn"
    ],
@@ -144,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.617,
+   "score": 1.529,
    "sources": [
     "hn"
    ],
@@ -169,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50459926"
     }
    ],
-   "score": 1.59,
+   "score": 1.504,
    "sources": [
     "hn"
    ],
@@ -194,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50450531"
     }
    ],
-   "score": 1.54,
+   "score": 1.456,
    "sources": [
     "hn"
    ],
@@ -219,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50445475"
     }
    ],
-   "score": 1.505,
+   "score": 1.423,
    "sources": [
     "hn"
    ],
@@ -244,11 +294,11 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 1.363,
+   "score": 1.289,
    "sources": [
     "hn"
    ],
-   "summary": "People need affordable, high-capacity, long-range wireless for private networks, but existing spectrum licensing and shared models are expensive, limited, and congested."
+   "summary": "People need affordable, high‑capacity, long‑range wireless for private networks, but existing spectrum licensing and shared models are expensive, limited, and congested."
   },
   {
    "id": "d006b35c",
@@ -269,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 1.287,
+   "score": 1.217,
    "sources": [
     "hn"
    ],
@@ -294,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50618512"
     }
    ],
-   "score": 1.274,
+   "score": 1.205,
    "sources": [
     "hn"
    ],
@@ -304,7 +354,7 @@
    "id": "58359836",
    "last_seen": "2026-11-23T16:15:12Z",
    "mentions": 1,
-   "name": "Wine desktop integration on Windows 7",
+   "name": "Wine integration on Windows 7",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -319,11 +369,11 @@
      "url": "https://news.ycombinator.com/item?id=50614291"
     }
    ],
-   "score": 1.263,
+   "score": 1.195,
    "sources": [
     "hn"
    ],
-   "summary": "Users want Wine applications to behave like native Windows programs—showing proper icons, shortcuts, file associations, and context‑menu entries—but the current Wine integration on Windows 7 is incomplete, buggy, and lacks seamless shell integration."
+   "summary": "Users want to run Linux applications on Windows 7 with native desktop integration—icons, file associations, and taskbar support—but Wine’s current Windows‑side integration is incomplete and clunky."
   },
   {
    "id": "0ba58f66",
@@ -344,11 +394,11 @@
      "url": "https://stackoverflow.com/questions/80018002/how-to-use-autograd-grad-to-implement-gradient-clipping-in-pytorch"
     }
    ],
-   "score": 1.148,
+   "score": 1.085,
    "sources": [
     "se"
    ],
-   "summary": "Users need to clip gradients returned by autograd.grad, but existing clipping utilities only work on model parameters, leaving them unable to control gradient magnitude and causing training instability."
+   "summary": "Users need to clip gradients returned by autograd.grad, but existing clipping utilities only work on model parameters, leaving them unable to control gradient magnitude and risking exploding gradients."
   },
   {
    "id": "1338b293",
@@ -369,11 +419,11 @@
      "url": "https://news.ycombinator.com/item?id=50578616"
     }
    ],
-   "score": 1.092,
+   "score": 1.033,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a simple method to prevent AI boxes from connecting to their fridge’s Wi‑Fi, but current routers lack fine‑grained device filtering or isolation to stop these devices from interfering."
+   "summary": "Users want to prevent AI boxes from accessing their fridge’s Wi‑Fi to avoid interference, but current routers lack fine‑grained device isolation or blocking features."
   },
   {
    "id": "ef5ab511",
@@ -394,11 +444,11 @@
      "url": "https://news.ycombinator.com/item?id=50569388"
     }
    ],
-   "score": 1.058,
+   "score": 1.001,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to keep their CAD projects private, but the free OnShape plan only allows public projects, preventing confidential work."
+   "summary": "Users want to keep their OnShape projects private, but the free plan only allows public projects, preventing confidential work."
   },
   {
    "id": "91162287",
@@ -419,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50565383"
     }
    ],
-   "score": 1.044,
+   "score": 0.988,
    "sources": [
     "hn"
    ],
@@ -444,69 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50559266"
     }
    ],
-   "score": 1.028,
+   "score": 0.973,
    "sources": [
     "hn"
    ],
    "summary": "Users want URLs to automatically generate previews when posted, but Matrix disables this feature by default, forcing them to manually enable or use workarounds."
-  },
-  {
-   "id": "6dcdcab3",
-   "last_seen": "2026-11-19T05:09:30Z",
-   "mentions": 1,
-   "name": "Curated model recommendation platform with voting",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "frogperson",
-     "author_url": "https://news.ycombinator.com/user?id=frogperson",
-     "date": "2026-11-19T05:09:30Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…this stuff. Why cant i type in a use case and get a model recommendation? Why is there no up/down voting for models? surely someone could slop that together with a catchy name.",
-     "url": "https://news.ycombinator.com/item?id=50556288"
-    }
-   ],
-   "score": 1.013,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want a community‑driven platform that curates and ranks AI models, but existing marketplaces lack transparent voting and expert curation."
-  },
-  {
-   "id": "63f38282",
-   "last_seen": "2026-11-18T17:29:58Z",
-   "mentions": 1,
-   "name": "SSH host key change warning guidance",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "jkingsman",
-     "author_url": "https://news.ycombinator.com/user?id=jkingsman",
-     "date": "2026-11-18T17:29:58Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…your instance is thoroughly pwned by someone doing something extremely bad\". I wish there was more informative data to guide users on the appropriate behavior, but I suspect folks will continue mindlessly clearing the key and going about…",
-     "url": "https://news.ycombinator.com/item?id=50549240"
-    }
-   ],
-   "score": 0.989,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need clearer, actionable instructions when SSH alerts them to a host key change, as current warnings are ambiguous and fail to explain how to verify and update the key safely."
   }
  ],
  "stats": {
-  "needs_found": 110,
+  "needs_found": 112,
   "needs_in_window": 43,
-  "posts_classified": 230,
+  "posts_classified": 234,
   "problems_in_window": 43
  },
- "updated_at": "2026-12-02T23:00:00Z",
+ "updated_at": "2026-12-04T02:00:00Z",
  "window_days": 30
 }

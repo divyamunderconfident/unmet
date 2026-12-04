@@ -1428,5 +1428,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50728550"
+ },
+ {
+  "author": "jiggunjer",
+  "author_url": "https://news.ycombinator.com/user?id=jiggunjer",
+  "created_at": 1796309748,
+  "id": "hn:50746641",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Design terrain maps with a 2D plan language",
+  "quote": "Interesting applications for game design too perhaps. I was looking for a way to design terrain maps using a 2d plan language.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50746641"
+ },
+ {
+  "author": "martin82",
+  "author_url": "https://news.ycombinator.com/user?id=martin82",
+  "created_at": 1796346978,
+  "id": "hn:50755037",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Enforce Yubikey authentication for protected hosts",
+  "quote": "I'm loving it so far but I wish there was some way to enforce Yubikey interactions when going into some hosts that I want especially protected.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50755037"
  }
 ]

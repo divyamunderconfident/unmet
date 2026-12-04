@@ -1313,6 +1313,30 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50740000": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50744652": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50746641": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Design terrain maps with a 2D plan language"
+ },
+ "hn:50755037": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Enforce Yubikey authentication for protected hosts"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
