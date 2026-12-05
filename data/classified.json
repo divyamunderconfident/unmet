@@ -1337,6 +1337,24 @@
   "pay_signal": false,
   "problem": "Enforce Yubikey authentication for protected hosts"
  },
+ "hn:50761070": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50762185": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50764921": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Prevent job application spam on HN Jobs"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

@@ -1454,5 +1454,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50755037"
+ },
+ {
+  "author": "silisili",
+  "author_url": "https://news.ycombinator.com/user?id=silisili",
+  "created_at": 1796409437,
+  "id": "hn:50764921",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Prevent job application spam on HN Jobs",
+  "quote": "I hear this all the time. The bad actors are ruining it for everyone. I wish there was an easy way to solve it, but can't think of an easy one. How do you \"punish\" people for spamming applications? Charge money to apply? Maintain a shared…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50764921"
  }
 ]
