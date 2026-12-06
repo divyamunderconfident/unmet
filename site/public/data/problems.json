@@ -19,11 +19,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 2.602,
+   "score": 2.482,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
+   "summary": "People want a comprehensive, authoritative guide on AI‑driven software factories, but existing resources are fragmented, outdated, or too specialized."
   },
   {
    "id": "b3ac8b23",
@@ -44,11 +44,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.975,
+   "score": 1.884,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited discovery."
   },
   {
    "id": "f69ea651",
@@ -69,11 +69,11 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.961,
+   "score": 1.87,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
   },
   {
    "id": "79dc21e7",
@@ -94,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.938,
+   "score": 1.848,
    "sources": [
     "hn"
    ],
@@ -104,7 +104,7 @@
    "id": "d2f917e2",
    "last_seen": "2026-12-04T01:16:18Z",
    "mentions": 1,
-   "name": "Require Yubikey for protected hosts",
+   "name": "Enforce Yubikey authentication for protected hosts",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -119,11 +119,11 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.869,
+   "score": 1.783,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to enforce Yubikey authentication on protected hosts, but existing solutions lack seamless integration and fail to guarantee enforcement across all access points."
+   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
   },
   {
    "id": "f3501e05",
@@ -144,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.83,
+   "score": 1.745,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a simple way to convert 2D plan language into detailed terrain maps, but existing tools either lack support for the language or produce low‑quality, non‑editable outputs."
+   "summary": "Users need to convert 2D plan language into detailed terrain maps, but existing tools either lack direct support for the language or produce low‑quality, non‑interactive outputs."
   },
   {
    "id": "9f3ba2cf",
@@ -169,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.735,
+   "score": 1.655,
    "sources": [
     "hn"
    ],
@@ -194,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.639,
+   "score": 1.563,
    "sources": [
     "hn"
    ],
@@ -219,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.431,
+   "score": 1.365,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive or costly download options, but existing alternatives lack compatibility, ease of use, or sufficient content."
+   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited in format, or lack reliable offline support."
   },
   {
    "id": "f7843cc2",
@@ -244,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50459926"
     }
    ],
-   "score": 1.408,
+   "score": 1.343,
    "sources": [
     "hn"
    ],
@@ -269,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50450531"
     }
    ],
-   "score": 1.363,
+   "score": 1.3,
    "sources": [
     "hn"
    ],
@@ -294,11 +294,11 @@
      "url": "https://news.ycombinator.com/item?id=50445475"
     }
    ],
-   "score": 1.332,
+   "score": 1.271,
    "sources": [
     "hn"
    ],
-   "summary": "Small customers want affordable, flexible plans with data caps and local support, but Starlink offers only high‑price, unlimited plans that don’t fit their needs."
+   "summary": "Small customers want affordable, flexible plans with data caps and local support, but Starlink offers only high‑price, unlimited plans that don’t meet their needs."
   },
   {
    "id": "9c1283f4",
@@ -319,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 1.207,
+   "score": 1.151,
    "sources": [
     "hn"
    ],
@@ -344,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 1.139,
+   "score": 1.086,
    "sources": [
     "hn"
    ],
@@ -369,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50618512"
     }
    ],
-   "score": 1.128,
+   "score": 1.075,
    "sources": [
     "hn"
    ],
@@ -379,7 +379,7 @@
    "id": "58359836",
    "last_seen": "2026-11-23T16:15:12Z",
    "mentions": 1,
-   "name": "Wine desktop integration on Windows 7",
+   "name": "Wine desktop integration on Linux",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -394,11 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50614291"
     }
    ],
-   "score": 1.118,
+   "score": 1.067,
    "sources": [
     "hn"
    ],
-   "summary": "Users want Wine applications to behave like native Windows programs—showing proper icons, shortcuts, and file associations—yet current Wine integration is incomplete, clunky, and lacks full shell support."
+   "summary": "Users want Windows 7 applications to appear as native Linux desktop icons and start‑menu entries, but Wine’s current integration lacks proper icon handling, menu integration, and consistent desktop behavior."
   },
   {
    "id": "0ba58f66",
@@ -419,7 +419,7 @@
      "url": "https://stackoverflow.com/questions/80018002/how-to-use-autograd-grad-to-implement-gradient-clipping-in-pytorch"
     }
    ],
-   "score": 1.016,
+   "score": 0.969,
    "sources": [
     "se"
    ],
@@ -444,11 +444,11 @@
      "url": "https://news.ycombinator.com/item?id=50578616"
     }
    ],
-   "score": 0.967,
+   "score": 0.922,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to prevent AI boxes from accessing their fridge’s Wi‑Fi to avoid interference, but current routers lack fine‑grained device isolation or blocking features."
+   "summary": "Users want a simple method to prevent AI boxes from connecting to their fridge’s Wi‑Fi, but current routers lack fine‑grained device filtering or isolation to stop these devices from interfering."
   },
   {
    "id": "ef5ab511",
@@ -469,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50569388"
     }
    ],
-   "score": 0.937,
+   "score": 0.893,
    "sources": [
     "hn"
    ],
@@ -494,7 +494,7 @@
      "url": "https://news.ycombinator.com/item?id=50565383"
     }
    ],
-   "score": 0.924,
+   "score": 0.882,
    "sources": [
     "hn"
    ],
@@ -503,10 +503,10 @@
  ],
  "stats": {
   "needs_found": 113,
-  "needs_in_window": 44,
+  "needs_in_window": 41,
   "posts_classified": 237,
-  "problems_in_window": 44
+  "problems_in_window": 41
  },
- "updated_at": "2026-12-05T10:00:00Z",
+ "updated_at": "2026-12-06T09:00:00Z",
  "window_days": 30
 }
