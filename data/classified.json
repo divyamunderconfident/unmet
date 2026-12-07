@@ -1355,6 +1355,18 @@
   "pay_signal": false,
   "problem": "Prevent job application spam on HN Jobs"
  },
+ "hn:50783433": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Utility to auto-update SSH config with latest PQC algorithms"
+ },
+ "hn:50787779": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

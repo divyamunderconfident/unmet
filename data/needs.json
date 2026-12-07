@@ -1467,5 +1467,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50764921"
+ },
+ {
+  "author": "YesThatTom2",
+  "author_url": "https://news.ycombinator.com/user?id=YesThatTom2",
+  "created_at": 1796561702,
+  "id": "hn:50783433",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Utility to auto-update SSH config with latest PQC algorithms",
+  "quote": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it's ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50783433"
  }
 ]
