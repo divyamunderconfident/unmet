@@ -1480,5 +1480,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50783433"
+ },
+ {
+  "author": "iaaan",
+  "author_url": "https://news.ycombinator.com/user?id=iaaan",
+  "created_at": 1796667522,
+  "id": "hn:50798474",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Need a curated list of Rust JSON parsers and alternatives",
+  "quote": "…the canonical thing to use for a given task. Every language has this problem. I wish there was at least a nice listing of adjacent or competing solutions for a given problem. When I search Kagi (or Google) for \"rust json parser\", the first…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50798474"
+ },
+ {
+  "author": "mcoliver",
+  "author_url": "https://news.ycombinator.com/user?id=mcoliver",
+  "created_at": 1796704443,
+  "id": "hn:50804277",
+  "pain": 3,
+  "pay_signal": false,
+  "problem": "Need a system to prove independent invention of software",
+  "quote": "I don't know how to articulate this well. I wish there was a way for people to prove that they stumbled across an idea or thing independently and produced something novel. So if you decided you wanted to build a photo editor, and you did…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50804277"
  }
 ]

@@ -1367,6 +1367,30 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50798276": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50798474": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Need a curated list of Rust JSON parsers and alternatives"
+ },
+ "hn:50799930": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50804277": {
+  "is_need": true,
+  "pain": 3,
+  "pay_signal": false,
+  "problem": "Need a system to prove independent invention of software"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

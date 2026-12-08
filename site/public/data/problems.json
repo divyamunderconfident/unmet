@@ -1,6 +1,31 @@
 {
  "problems": [
   {
+   "id": "cf5d3bb6",
+   "last_seen": "2026-12-08T04:34:03Z",
+   "mentions": 1,
+   "name": "Proof of independent software invention",
+   "pain": 3.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "mcoliver",
+     "author_url": "https://news.ycombinator.com/user?id=mcoliver",
+     "date": "2026-12-08T04:34:03Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I don't know how to articulate this well. I wish there was a way for people to prove that they stumbled across an idea or thing independently and produced something novel. So if you decided you wanted to build a photo editor, and you did…",
+     "url": "https://news.ycombinator.com/item?id=50804277"
+    }
+   ],
+   "score": 2.954,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+  },
+  {
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
@@ -19,11 +44,36 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 2.357,
+   "score": 2.234,
    "sources": [
     "hn"
    ],
-   "summary": "People want a comprehensive, authoritative guide on AI‑driven software factories, but existing resources are fragmented, outdated, or too specialized."
+   "summary": "People want a comprehensive, up‑to‑date guide on AI‑driven software factories, but existing resources are fragmented, outdated, or too narrowly focused."
+  },
+  {
+   "id": "5fac0aef",
+   "last_seen": "2026-12-07T18:18:42Z",
+   "mentions": 1,
+   "name": "Curated list of Rust JSON parsers",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "iaaan",
+     "author_url": "https://news.ycombinator.com/user?id=iaaan",
+     "date": "2026-12-07T18:18:42Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…the canonical thing to use for a given task. Every language has this problem. I wish there was at least a nice listing of adjacent or competing solutions for a given problem. When I search Kagi (or Google) for \"rust json parser\", the first…",
+     "url": "https://news.ycombinator.com/item?id=50798474"
+    }
+   ],
+   "score": 1.928,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need a comprehensive, comparative list of Rust JSON parsers and alternatives, as existing resources are fragmented and lack clear guidance."
   },
   {
    "id": "6f3110a5",
@@ -44,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.915,
+   "score": 1.815,
    "sources": [
     "hn"
    ],
@@ -69,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.789,
+   "score": 1.696,
    "sources": [
     "hn"
    ],
@@ -94,7 +144,7 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.776,
+   "score": 1.683,
    "sources": [
     "hn"
    ],
@@ -119,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.755,
+   "score": 1.663,
    "sources": [
     "hn"
    ],
@@ -144,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.693,
+   "score": 1.605,
    "sources": [
     "hn"
    ],
@@ -169,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.657,
+   "score": 1.571,
    "sources": [
     "hn"
    ],
@@ -194,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.571,
+   "score": 1.489,
    "sources": [
     "hn"
    ],
@@ -219,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.484,
+   "score": 1.407,
    "sources": [
     "hn"
    ],
@@ -244,11 +294,11 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.296,
+   "score": 1.229,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive or costly download options, but existing alternatives lack compatibility, ease of use, or sufficient content."
+   "summary": "Users need a reliable way to download audiobooks for offline listening, but Audible’s built‑in download feature is limited or inconvenient, so they seek a better solution."
   },
   {
    "id": "f7843cc2",
@@ -269,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50459926"
     }
    ],
-   "score": 1.275,
+   "score": 1.209,
    "sources": [
     "hn"
    ],
@@ -294,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50450531"
     }
    ],
-   "score": 1.235,
+   "score": 1.17,
    "sources": [
     "hn"
    ],
@@ -319,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50445475"
     }
    ],
-   "score": 1.207,
+   "score": 1.144,
    "sources": [
     "hn"
    ],
@@ -344,11 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 1.093,
+   "score": 1.036,
    "sources": [
     "hn"
    ],
-   "summary": "People need affordable, high-capacity, long-range wireless for private networks, but existing spectrum licensing and shared models are expensive, restrictive, and congested."
+   "summary": "Users need affordable, reliable private long-range spectrum, but licensed bands are costly and unlicensed bands are congested and lack protection."
   },
   {
    "id": "d006b35c",
@@ -369,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 1.032,
+   "score": 0.978,
    "sources": [
     "hn"
    ],
@@ -394,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50618512"
     }
    ],
-   "score": 1.021,
+   "score": 0.968,
    "sources": [
     "hn"
    ],
@@ -404,7 +454,7 @@
    "id": "58359836",
    "last_seen": "2026-11-23T16:15:12Z",
    "mentions": 1,
-   "name": "Wine desktop integration on Windows 7",
+   "name": "Wine Windows 7 desktop integration",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -419,11 +469,11 @@
      "url": "https://news.ycombinator.com/item?id=50614291"
     }
    ],
-   "score": 1.013,
+   "score": 0.96,
    "sources": [
     "hn"
    ],
-   "summary": "Users want Wine applications to behave like native Windows programs—showing proper icons, shortcuts, file associations, and context‑menu entries—but the current Wine integration on Windows 7 is incomplete, buggy, and lacks seamless shell integration."
+   "summary": "Users want to run Windows 7 applications through Wine with full desktop integration—Start menu, taskbar, and desktop icons—yet current Wine lacks native Windows 7 UI support and seamless integration with Linux desktop environments."
   },
   {
    "id": "0ba58f66",
@@ -444,69 +494,19 @@
      "url": "https://stackoverflow.com/questions/80018002/how-to-use-autograd-grad-to-implement-gradient-clipping-in-pytorch"
     }
    ],
-   "score": 0.92,
+   "score": 0.872,
    "sources": [
     "se"
    ],
-   "summary": "Users need to clip gradients computed via autograd.grad, but existing clipping utilities only work on tensors after backward, leaving them without a straightforward way to apply clipping to manually computed gradients."
-  },
-  {
-   "id": "1338b293",
-   "last_seen": "2026-11-20T17:34:20Z",
-   "mentions": 1,
-   "name": "Block fridge Wi‑Fi with AI box",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "indubioproIO",
-     "author_url": "https://news.ycombinator.com/user?id=indubioproIO",
-     "date": "2026-11-20T17:34:20Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I wish there was a \"brick its wifi\" AI-box. You setup the box, you select the target, it worms itself in, finds the wifi driver and bricks it. Or if it can find or make alternativ firmware. Just device reconqista without desoldering stuff.",
-     "url": "https://news.ycombinator.com/item?id=50578616"
-    }
-   ],
-   "score": 0.876,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to disable their smart fridge’s Wi‑Fi using an AI box, but current tools either lack precise targeting or are too complex to configure."
-  },
-  {
-   "id": "ef5ab511",
-   "last_seen": "2026-11-20T02:22:53Z",
-   "mentions": 1,
-   "name": "Private projects on OnShape free plan",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "dividedbyzero",
-     "author_url": "https://news.ycombinator.com/user?id=dividedbyzero",
-     "date": "2026-11-20T02:22:53Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I wish there was a way to have at least a small number of projects private with OnShape's free plan. With everything public I can't use existing models I have the right to use, but not to re-publish, that's very limiting. Their cheapest…",
-     "url": "https://news.ycombinator.com/item?id=50569388"
-    }
-   ],
-   "score": 0.849,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to keep their projects private, but the free plan only allows public projects, preventing confidential work."
+   "summary": "Users need to clip gradients returned by autograd.grad, but existing clipping utilities only work on model parameters, leaving them unable to control gradient magnitude and risking exploding gradients."
   }
  ],
  "stats": {
-  "needs_found": 114,
+  "needs_found": 116,
   "needs_in_window": 39,
-  "posts_classified": 239,
+  "posts_classified": 243,
   "problems_in_window": 39
  },
- "updated_at": "2026-12-07T10:00:00Z",
+ "updated_at": "2026-12-08T12:00:00Z",
  "window_days": 30
 }
