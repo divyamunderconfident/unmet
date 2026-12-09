@@ -1391,6 +1391,24 @@
   "pay_signal": false,
   "problem": "Need a system to prove independent invention of software"
  },
+ "hn:50809879": {
+  "is_need": false,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50814855": {
+  "is_need": false,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50816523": {
+  "is_need": false,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
