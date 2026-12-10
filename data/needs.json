@@ -1506,5 +1506,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50804277"
+ },
+ {
+  "author": "MisterMunchkin",
+  "author_url": "https://news.ycombinator.com/user?id=MisterMunchkin",
+  "created_at": 1796893933,
+  "id": "hn:50835612",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Notify when new articles are published",
+  "quote": "Her articles are really good, I wish there was a way to be notified when they come out. I've really enjoyed reading these, there's a lot of talent there.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50835612"
+ },
+ {
+  "author": "figassis",
+  "author_url": "https://news.ycombinator.com/user?id=figassis",
+  "created_at": 1796896826,
+  "id": "hn:50835940",
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "CMS without git workflow for non-engineers",
+  "quote": "I'm an engineer building most of my tools. I would pay for this to have a stable system where I don't have to pay the cognitive load of building, to use it. Also, I hate WP with a passion. Today I self host Ghost. It's good, I have no…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50835940"
  }
 ]

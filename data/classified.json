@@ -1409,6 +1409,36 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50825748": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50831609": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50831964": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50835612": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Notify when new articles are published"
+ },
+ "hn:50835940": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "CMS without git workflow for non-engineers"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
