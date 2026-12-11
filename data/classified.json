@@ -1439,6 +1439,30 @@
   "pay_signal": true,
   "problem": "CMS without git workflow for non-engineers"
  },
+ "hn:50843230": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Access to deidentified vet data for pet owners"
+ },
+ "hn:50843475": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50845835": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50849456": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Simple email client for GNOME"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

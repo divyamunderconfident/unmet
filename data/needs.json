@@ -1532,5 +1532,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50835940"
+ },
+ {
+  "author": "romanows",
+  "author_url": "https://news.ycombinator.com/user?id=romanows",
+  "created_at": 1796931826,
+  "id": "hn:50843230",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Access to deidentified vet data for pet owners",
+  "quote": "…test that you're proposing will change our default course of action? 50%? 1%?\" I wish there was some way to get vet data, deidentify it wrt the owners, and release it to the commons so pet owners could make better decisions.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50843230"
+ },
+ {
+  "author": "rbanffy",
+  "author_url": "https://news.ycombinator.com/user?id=rbanffy",
+  "created_at": 1796971057,
+  "id": "hn:50849456",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Simple email client for GNOME",
+  "quote": "…netbooks) and suffer with some web apps (GMail is a pain to use with them - I wish there was a simple email client for GNOME that weren't too simple).",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50849456"
  }
 ]

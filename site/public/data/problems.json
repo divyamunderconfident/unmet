@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.963,
+   "score": 2.814,
    "sources": [
     "hn"
    ],
@@ -44,17 +44,67 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 2.654,
+   "score": 2.52,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
   },
   {
+   "id": "dd4001b3",
+   "last_seen": "2026-12-11T06:37:37Z",
+   "mentions": 1,
+   "name": "Lightweight GNOME email client",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "rbanffy",
+     "author_url": "https://news.ycombinator.com/user?id=rbanffy",
+     "date": "2026-12-11T06:37:37Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…netbooks) and suffer with some web apps (GMail is a pain to use with them - I wish there was a simple email client for GNOME that weren't too simple).",
+     "url": "https://news.ycombinator.com/item?id=50849456"
+    }
+   ],
+   "score": 1.958,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want a simple, fast email client that fits GNOME’s look and feel, but existing options are either too feature‑heavy, resource‑intensive, or poorly integrated."
+  },
+  {
+   "id": "64c3a590",
+   "last_seen": "2026-12-10T19:43:46Z",
+   "mentions": 1,
+   "name": "Pet owners lack access to deidentified vet data",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "romanows",
+     "author_url": "https://news.ycombinator.com/user?id=romanows",
+     "date": "2026-12-10T19:43:46Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…test that you're proposing will change our default course of action? 50%? 1%?\" I wish there was some way to get vet data, deidentify it wrt the owners, and release it to the commons so pet owners could make better decisions.",
+     "url": "https://news.ycombinator.com/item?id=50843230"
+    }
+   ],
+   "score": 1.914,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
+  },
+  {
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Lack of authoritative AI software factory textbook",
+   "name": "Missing authoritative textbook on AI‑driven software factories",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -69,11 +119,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 2.007,
+   "score": 1.906,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and managers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but existing resources are fragmented, outdated, or lack depth and practical authority."
+   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
   },
   {
    "id": "5fac0aef",
@@ -94,7 +144,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.732,
+   "score": 1.645,
    "sources": [
     "hn"
    ],
@@ -104,7 +154,7 @@
    "id": "6f3110a5",
    "last_seen": "2026-12-06T12:55:02Z",
    "mentions": 1,
-   "name": "Auto-update SSH config for PQC algorithms",
+   "name": "Auto-update SSH config with PQC algorithms",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -119,11 +169,11 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.63,
+   "score": 1.548,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lack up‑to‑date algorithm support."
+   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lag behind current standards."
   },
   {
    "id": "b3ac8b23",
@@ -144,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.523,
+   "score": 1.447,
    "sources": [
     "hn"
    ],
@@ -169,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.512,
+   "score": 1.436,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
   },
   {
    "id": "79dc21e7",
@@ -194,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.494,
+   "score": 1.419,
    "sources": [
     "hn"
    ],
@@ -204,7 +254,7 @@
    "id": "d2f917e2",
    "last_seen": "2026-12-04T01:16:18Z",
    "mentions": 1,
-   "name": "Enforce Yubikey authentication for protected hosts",
+   "name": "Require Yubikey for protected hosts",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -219,11 +269,11 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.442,
+   "score": 1.369,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
+   "summary": "Users need to enforce Yubikey authentication on protected hosts, but existing solutions lack seamless integration and fail to guarantee enforcement across all access points."
   },
   {
    "id": "f3501e05",
@@ -244,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.411,
+   "score": 1.34,
    "sources": [
     "hn"
    ],
@@ -269,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.338,
+   "score": 1.271,
    "sources": [
     "hn"
    ],
@@ -294,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.264,
+   "score": 1.2,
    "sources": [
     "hn"
    ],
@@ -319,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.104,
+   "score": 1.048,
    "sources": [
     "hn"
    ],
@@ -329,7 +379,7 @@
    "id": "f7843cc2",
    "last_seen": "2026-11-11T22:46:05Z",
    "mentions": 1,
-   "name": "Fuel pump and line for drum transport",
+   "name": "Automated fuel transfer pump and line",
    "pain": 3.0,
    "pay_signal": true,
    "people": 1,
@@ -344,61 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50459926"
     }
    ],
-   "score": 1.086,
+   "score": 1.031,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a pump and line to eliminate manual fuel drum transport, but existing solutions are either too bulky or cost-prohibitive."
-  },
-  {
-   "id": "a5ae092a",
-   "last_seen": "2026-11-11T07:10:24Z",
-   "mentions": 1,
-   "name": "Local AI runtime for large codebases",
-   "pain": 3.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "jph",
-     "author_url": "https://news.ycombinator.com/user?id=jph",
-     "date": "2026-11-11T07:10:24Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "If you ask who would pay for Apple local models, I would. A Mac Studio high end 512GB costs ~$1000/month for 3 years versus my current run rate of ~$1000/month for five devs for Claude Ultra (or ~$10k/week for Claude Sonnet if I paid API…",
-     "url": "https://news.ycombinator.com/item?id=50450531"
-    }
-   ],
-   "score": 1.051,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Developers need to run large AI models locally on extensive codebases efficiently, but existing solutions are either too slow, memory‑intensive, or require cloud services, limiting real‑time analysis and privacy."
-  },
-  {
-   "id": "db07bc53",
-   "last_seen": "2026-11-10T19:57:39Z",
-   "mentions": 1,
-   "name": "Starlink plan missing small business features",
-   "pain": 3.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "hugmynutus",
-     "author_url": "https://news.ycombinator.com/user?id=hugmynutus",
-     "date": "2026-11-10T19:57:39Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…The segmentation is strange as offering this as 'up-sell' is 100% businesses would pay for. You don't have to take my word on it, as there is a validated market of 'resellers' [2] where you functionally join the reseller's enterprise plan.…",
-     "url": "https://news.ycombinator.com/item?id=50445475"
-    }
-   ],
-   "score": 1.027,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Small customers want affordable, flexible plans with data limits and support, but Starlink offers only high‑cost, unlimited plans that don’t fit their budgets."
+   "summary": "Users need a pump and line system to move fuel from drums to tanks without manual drum handling, but existing solutions require manual transport and lack integrated pumping."
   },
   {
    "id": "2ae3a3bc",
@@ -419,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50835612"
     }
    ],
-   "score": 0.986,
+   "score": 0.937,
    "sources": [
     "hn"
    ],
@@ -444,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 0.93,
+   "score": 0.884,
    "sources": [
     "hn"
    ],
@@ -469,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 0.878,
+   "score": 0.834,
    "sources": [
     "hn"
    ],
@@ -494,7 +494,7 @@
      "url": "https://news.ycombinator.com/item?id=50618512"
     }
    ],
-   "score": 0.87,
+   "score": 0.826,
    "sources": [
     "hn"
    ],
@@ -502,11 +502,11 @@
   }
  ],
  "stats": {
-  "needs_found": 118,
-  "needs_in_window": 37,
-  "posts_classified": 251,
-  "problems_in_window": 37
+  "needs_found": 120,
+  "needs_in_window": 35,
+  "posts_classified": 255,
+  "problems_in_window": 35
  },
- "updated_at": "2026-12-10T16:00:00Z",
+ "updated_at": "2026-12-11T17:00:00Z",
  "window_days": 30
 }
