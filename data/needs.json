@@ -1558,5 +1558,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50849456"
+ },
+ {
+  "author": "QGQBGdeZREunxLe",
+  "author_url": "https://news.ycombinator.com/user?id=QGQBGdeZREunxLe",
+  "created_at": 1797033101,
+  "id": "hn:50860947",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Missing PDFX format or tool",
+  "quote": "Why is there no PDFX or something with just that?",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50860947"
+ },
+ {
+  "author": "conception",
+  "author_url": "https://news.ycombinator.com/user?id=conception",
+  "created_at": 1797037670,
+  "id": "hn:50861487",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "More tooling for Asciidoc",
+  "quote": "Asciidoc is so good, I wish there was more tooling for it. It's my markdown alternative when I need the layout to do anything useful at all.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50861487"
  }
 ]

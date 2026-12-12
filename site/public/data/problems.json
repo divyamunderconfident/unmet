@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.814,
+   "score": 2.684,
    "sources": [
     "hn"
    ],
@@ -44,11 +44,36 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 2.52,
+   "score": 2.404,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+  },
+  {
+   "id": "a01e7603",
+   "last_seen": "2026-12-12T01:07:50Z",
+   "mentions": 1,
+   "name": "Limited Asciidoc tooling",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "conception",
+     "author_url": "https://news.ycombinator.com/user?id=conception",
+     "date": "2026-12-12T01:07:50Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Asciidoc is so good, I wish there was more tooling for it. It's my markdown alternative when I need the layout to do anything useful at all.",
+     "url": "https://news.ycombinator.com/item?id=50861487"
+    }
+   ],
+   "score": 1.94,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need richer, more integrated tools for Asciidoc, but existing solutions lack advanced features, seamless IDE support, and robust conversion workflows."
   },
   {
    "id": "dd4001b3",
@@ -69,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.958,
+   "score": 1.867,
    "sources": [
     "hn"
    ],
@@ -94,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.914,
+   "score": 1.825,
    "sources": [
     "hn"
    ],
@@ -104,7 +129,7 @@
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Missing authoritative textbook on AI‑driven software factories",
+   "name": "Lack of authoritative AI software factory textbook",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -119,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.906,
+   "score": 1.817,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
+   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
   },
   {
    "id": "5fac0aef",
@@ -144,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.645,
+   "score": 1.569,
    "sources": [
     "hn"
    ],
@@ -154,7 +179,7 @@
    "id": "6f3110a5",
    "last_seen": "2026-12-06T12:55:02Z",
    "mentions": 1,
-   "name": "Auto-update SSH config with PQC algorithms",
+   "name": "Auto-update SSH config for PQC algorithms",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -169,11 +194,11 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.548,
+   "score": 1.477,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lag behind current standards."
+   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lack up‑to‑date algorithm support."
   },
   {
    "id": "b3ac8b23",
@@ -194,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.447,
+   "score": 1.38,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited discovery."
   },
   {
    "id": "f69ea651",
@@ -219,11 +244,11 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.436,
+   "score": 1.369,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
   },
   {
    "id": "79dc21e7",
@@ -244,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.419,
+   "score": 1.353,
    "sources": [
     "hn"
    ],
@@ -254,7 +279,7 @@
    "id": "d2f917e2",
    "last_seen": "2026-12-04T01:16:18Z",
    "mentions": 1,
-   "name": "Require Yubikey for protected hosts",
+   "name": "Enforce Yubikey authentication for protected hosts",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -269,11 +294,11 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.369,
+   "score": 1.306,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to enforce Yubikey authentication on protected hosts, but existing solutions lack seamless integration and fail to guarantee enforcement across all access points."
+   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
   },
   {
    "id": "f3501e05",
@@ -294,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.34,
+   "score": 1.278,
    "sources": [
     "hn"
    ],
@@ -319,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.271,
+   "score": 1.212,
    "sources": [
     "hn"
    ],
@@ -344,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.2,
+   "score": 1.144,
    "sources": [
     "hn"
    ],
@@ -369,36 +394,36 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.048,
+   "score": 1.0,
    "sources": [
     "hn"
    ],
    "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited in format, or lack reliable offline support."
   },
   {
-   "id": "f7843cc2",
-   "last_seen": "2026-11-11T22:46:05Z",
+   "id": "c1923b82",
+   "last_seen": "2026-12-11T23:51:41Z",
    "mentions": 1,
-   "name": "Automated fuel transfer pump and line",
-   "pain": 3.0,
-   "pay_signal": true,
+   "name": "Missing PDFX format or tool",
+   "pain": 1.0,
+   "pay_signal": false,
    "people": 1,
    "quotes": [
     {
-     "author": "AngryData",
-     "author_url": "https://news.ycombinator.com/user?id=AngryData",
-     "date": "2026-11-11T22:46:05Z",
+     "author": "QGQBGdeZREunxLe",
+     "author_url": "https://news.ycombinator.com/user?id=QGQBGdeZREunxLe",
+     "date": "2026-12-11T23:51:41Z",
      "site": "Hacker News",
      "source": "hn",
-     "text": "A just a single day of labor would pay for a fuel pump and line so nobody has to carry fuel drums up a staircase. Im all for doing some dirty work when needed, but if they expect 100% uptime they should be ready for something as common as…",
-     "url": "https://news.ycombinator.com/item?id=50459926"
+     "text": "Why is there no PDFX or something with just that?",
+     "url": "https://news.ycombinator.com/item?id=50860947"
     }
    ],
-   "score": 1.031,
+   "score": 0.967,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a pump and line system to move fuel from drums to tanks without manual drum handling, but existing solutions require manual transport and lack integrated pumping."
+   "summary": "Users need a reliable way to create or view PDFX documents, but existing PDF tools do not support the PDFX format, leaving them unable to produce compliant, print-ready files."
   },
   {
    "id": "2ae3a3bc",
@@ -419,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50835612"
     }
    ],
-   "score": 0.937,
+   "score": 0.893,
    "sources": [
     "hn"
    ],
@@ -444,11 +469,11 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 0.884,
+   "score": 0.843,
    "sources": [
     "hn"
    ],
-   "summary": "People need affordable, high-capacity, long-range wireless for private networks, but existing spectrum licensing and shared models are expensive, limited, and congested."
+   "summary": "Users need affordable, reliable private long-range spectrum, but licensed bands are costly and unlicensed bands are congested and lack protection."
   },
   {
    "id": "d006b35c",
@@ -469,44 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50622142"
     }
    ],
-   "score": 0.834,
+   "score": 0.796,
    "sources": [
     "hn"
    ],
    "summary": "Users need an easy, automated way to patch unpatched Linux systems, but existing tools are complex, require manual configuration, or lack comprehensive coverage."
-  },
-  {
-   "id": "226180e6",
-   "last_seen": "2026-11-23T20:14:14Z",
-   "mentions": 1,
-   "name": "WSL YubiKey SSH integration issue",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "OptionOfT",
-     "author_url": "https://news.ycombinator.com/user?id=OptionOfT",
-     "date": "2026-11-23T20:14:14Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I wish there was a fool-proof way to do this with WSL. If I put in a YubiKey in Windows, I should be able to use it in WSL, and when I SSH into another machine.",
-     "url": "https://news.ycombinator.com/item?id=50618512"
-    }
-   ],
-   "score": 0.826,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to use YubiKey for SSH authentication inside Windows Subsystem for Linux, but current tools and drivers don’t support YubiKey in WSL, leaving them unable to authenticate securely."
   }
  ],
  "stats": {
-  "needs_found": 120,
-  "needs_in_window": 35,
-  "posts_classified": 255,
-  "problems_in_window": 35
+  "needs_found": 122,
+  "needs_in_window": 36,
+  "posts_classified": 258,
+  "problems_in_window": 36
  },
- "updated_at": "2026-12-11T17:00:00Z",
+ "updated_at": "2026-12-12T16:00:00Z",
  "window_days": 30
 }

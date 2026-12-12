@@ -1463,6 +1463,24 @@
   "pay_signal": false,
   "problem": "Simple email client for GNOME"
  },
+ "hn:50858473": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50860947": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Missing PDFX format or tool"
+ },
+ "hn:50861487": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "More tooling for Asciidoc"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
