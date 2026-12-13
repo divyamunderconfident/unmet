@@ -1584,5 +1584,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50861487"
+ },
+ {
+  "author": "codemind",
+  "author_url": "https://news.ycombinator.com/user?id=codemind",
+  "created_at": 1797112982,
+  "id": "hn:50870197",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Need detailed interview process info to boost paid conversion",
+  "quote": "…rate is low. In paid membership, user can get ATS score and tailor resume. I'm looking for a way to improve paid conversion rate. For it, going to add show detail information about interview/onboarding process.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50870197"
  }
 ]

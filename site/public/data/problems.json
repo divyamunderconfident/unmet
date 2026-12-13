@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.684,
+   "score": 2.559,
    "sources": [
     "hn"
    ],
@@ -44,11 +44,36 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 2.404,
+   "score": 2.292,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+  },
+  {
+   "id": "0b16b645",
+   "last_seen": "2026-12-12T22:03:02Z",
+   "mentions": 1,
+   "name": "Missing interview process details reduce paid conversion",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "codemind",
+     "author_url": "https://news.ycombinator.com/user?id=codemind",
+     "date": "2026-12-12T22:03:02Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…rate is low. In paid membership, user can get ATS score and tailor resume. I'm looking for a way to improve paid conversion rate. For it, going to add show detail information about interview/onboarding process.",
+     "url": "https://news.ycombinator.com/item?id=50870197"
+    }
+   ],
+   "score": 1.931,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, or not tailored to their needs."
   },
   {
    "id": "a01e7603",
@@ -69,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.94,
+   "score": 1.85,
    "sources": [
     "hn"
    ],
@@ -94,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.867,
+   "score": 1.78,
    "sources": [
     "hn"
    ],
@@ -119,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.825,
+   "score": 1.741,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
+   "summary": "Pet owners want to view their pet's medical records, but current systems restrict access and lack deidentified data sharing."
   },
   {
    "id": "6f4cf85a",
@@ -144,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.817,
+   "score": 1.733,
    "sources": [
     "hn"
    ],
@@ -169,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.569,
+   "score": 1.496,
    "sources": [
     "hn"
    ],
@@ -179,7 +204,7 @@
    "id": "6f3110a5",
    "last_seen": "2026-12-06T12:55:02Z",
    "mentions": 1,
-   "name": "Auto-update SSH config for PQC algorithms",
+   "name": "Auto-update SSH config with PQC algorithms",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -194,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.477,
+   "score": 1.408,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lack up‑to‑date algorithm support."
+   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lag behind current standards."
   },
   {
    "id": "b3ac8b23",
@@ -219,11 +244,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.38,
+   "score": 1.316,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited discovery."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
   },
   {
    "id": "f69ea651",
@@ -244,11 +269,11 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.369,
+   "score": 1.306,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
   },
   {
    "id": "79dc21e7",
@@ -269,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.353,
+   "score": 1.29,
    "sources": [
     "hn"
    ],
@@ -294,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.306,
+   "score": 1.245,
    "sources": [
     "hn"
    ],
@@ -319,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.278,
+   "score": 1.219,
    "sources": [
     "hn"
    ],
@@ -344,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.212,
+   "score": 1.156,
    "sources": [
     "hn"
    ],
@@ -369,7 +394,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.144,
+   "score": 1.091,
    "sources": [
     "hn"
    ],
@@ -394,11 +419,11 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 1.0,
+   "score": 0.953,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited in format, or lack reliable offline support."
+   "summary": "Users need a reliable way to download audiobooks for offline listening, but Audible’s built‑in download feature is limited or inconvenient, so they seek a better solution."
   },
   {
    "id": "c1923b82",
@@ -419,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50860947"
     }
    ],
-   "score": 0.967,
+   "score": 0.922,
    "sources": [
     "hn"
    ],
@@ -444,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50835612"
     }
    ],
-   "score": 0.893,
+   "score": 0.852,
    "sources": [
     "hn"
    ],
@@ -469,44 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50638718"
     }
    ],
-   "score": 0.843,
+   "score": 0.804,
    "sources": [
     "hn"
    ],
-   "summary": "Users need affordable, reliable private long-range spectrum, but licensed bands are costly and unlicensed bands are congested and lack protection."
-  },
-  {
-   "id": "d006b35c",
-   "last_seen": "2026-11-24T01:12:03Z",
-   "mentions": 1,
-   "name": "Simplified patching mode for unpatched Linux",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "p0lychromatic",
-     "author_url": "https://news.ycombinator.com/user?id=p0lychromatic",
-     "date": "2026-11-24T01:12:03Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…not a simple \"vibe-code your patch\" platform you can deploy in an emergency. I wish there was a reduced security mode that really just focuses on patching vulnerable software, and not defending itself from when the machine is already…",
-     "url": "https://news.ycombinator.com/item?id=50622142"
-    }
-   ],
-   "score": 0.796,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need an easy, automated way to patch unpatched Linux systems, but existing tools are complex, require manual configuration, or lack comprehensive coverage."
+   "summary": "Users need affordable, reliable private spectrum for long-range communications, but existing licensed bands are costly, congested, and limited in coverage, while unlicensed bands suffer interference and regulatory constraints."
   }
  ],
  "stats": {
-  "needs_found": 122,
-  "needs_in_window": 36,
-  "posts_classified": 258,
-  "problems_in_window": 36
+  "needs_found": 123,
+  "needs_in_window": 37,
+  "posts_classified": 259,
+  "problems_in_window": 37
  },
- "updated_at": "2026-12-12T16:00:00Z",
+ "updated_at": "2026-12-13T15:00:00Z",
  "window_days": 30
 }

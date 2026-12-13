@@ -1481,6 +1481,12 @@
   "pay_signal": false,
   "problem": "More tooling for Asciidoc"
  },
+ "hn:50870197": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Need detailed interview process info to boost paid conversion"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
