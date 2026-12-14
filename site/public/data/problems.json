@@ -1,6 +1,31 @@
 {
  "problems": [
   {
+   "id": "1eb59474",
+   "last_seen": "2026-12-14T13:16:28Z",
+   "mentions": 1,
+   "name": "Open agent-native phone OS",
+   "pain": 3.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "spiritanand",
+     "author_url": "https://news.ycombinator.com/user?id=spiritanand",
+     "date": "2026-12-14T13:16:28Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Ask HN: Why is there no open, agent-native phone OS yet?. On my laptop, my agents can do almost anything. Even for the simplest things, like changing the background or managing windows, I use agents. However, on my phone (I use Android and…",
+     "url": "https://news.ycombinator.com/item?id=50889455"
+    }
+   ],
+   "score": 2.983,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
+  },
+  {
    "id": "16dbfa15",
    "last_seen": "2026-12-10T10:00:26Z",
    "mentions": 1,
@@ -19,7 +44,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.559,
+   "score": 2.431,
    "sources": [
     "hn"
    ],
@@ -44,11 +69,61 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 2.292,
+   "score": 2.177,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+  },
+  {
+   "id": "217077f4",
+   "last_seen": "2026-12-14T01:43:11Z",
+   "mentions": 1,
+   "name": "Selective LLM usage for known tasks",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "Forgeties79",
+     "author_url": "https://news.ycombinator.com/user?id=Forgeties79",
+     "date": "2026-12-14T01:43:11Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…is so much learning that happens, as frustrating as it could be at times. I wish there was a way to only use LLMs for things I have already mostly or entirely figured out. That's not as easy of a litmus test as you would think",
+     "url": "https://news.ycombinator.com/item?id=50883950"
+    }
+   ],
+   "score": 1.942,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
+  },
+  {
+   "id": "48e98c5b",
+   "last_seen": "2026-12-13T17:45:38Z",
+   "mentions": 1,
+   "name": "Local time format distinct from UTC",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "harmonicasphere",
+     "author_url": "https://news.ycombinator.com/user?id=harmonicasphere",
+     "date": "2026-12-13T17:45:38Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wish there was a universally recognized format and semantic for local time that felt distinct from UTC time. It is a little bit annoying to have to re-compute UTC offsets, even if it's unambiguous. It'd be nice if you had several times…",
+     "url": "https://news.ycombinator.com/item?id=50879068"
+    }
+   ],
+   "score": 1.91,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need a clear, unambiguous way to display local time separately from UTC, but existing formats either default to UTC or mix time zones, causing confusion and misinterpretation."
   },
   {
    "id": "0b16b645",
@@ -69,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.931,
+   "score": 1.834,
    "sources": [
     "hn"
    ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, or not tailored to their needs."
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague and insufficient."
   },
   {
    "id": "a01e7603",
@@ -94,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.85,
+   "score": 1.757,
    "sources": [
     "hn"
    ],
@@ -119,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.78,
+   "score": 1.691,
    "sources": [
     "hn"
    ],
@@ -144,11 +219,11 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.741,
+   "score": 1.653,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pet's medical records, but current systems restrict access and lack deidentified data sharing."
+   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
   },
   {
    "id": "6f4cf85a",
@@ -169,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.733,
+   "score": 1.646,
    "sources": [
     "hn"
    ],
@@ -194,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.496,
+   "score": 1.421,
    "sources": [
     "hn"
    ],
@@ -219,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.408,
+   "score": 1.337,
    "sources": [
     "hn"
    ],
@@ -244,11 +319,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.316,
+   "score": 1.249,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
   },
   {
    "id": "f69ea651",
@@ -269,11 +344,11 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.306,
+   "score": 1.24,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but current sign‑up flows mandate phone verification, preventing account creation."
+   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
   },
   {
    "id": "79dc21e7",
@@ -294,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.29,
+   "score": 1.226,
    "sources": [
     "hn"
    ],
@@ -319,7 +394,7 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.245,
+   "score": 1.183,
    "sources": [
     "hn"
    ],
@@ -344,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.219,
+   "score": 1.158,
    "sources": [
     "hn"
    ],
@@ -369,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.156,
+   "score": 1.097,
    "sources": [
     "hn"
    ],
@@ -394,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 1.091,
+   "score": 1.037,
    "sources": [
     "hn"
    ],
@@ -419,94 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50678838"
     }
    ],
-   "score": 0.953,
+   "score": 0.905,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to download audiobooks for offline listening, but Audible’s built‑in download feature is limited or inconvenient, so they seek a better solution."
-  },
-  {
-   "id": "c1923b82",
-   "last_seen": "2026-12-11T23:51:41Z",
-   "mentions": 1,
-   "name": "Missing PDFX format or tool",
-   "pain": 1.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "QGQBGdeZREunxLe",
-     "author_url": "https://news.ycombinator.com/user?id=QGQBGdeZREunxLe",
-     "date": "2026-12-11T23:51:41Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "Why is there no PDFX or something with just that?",
-     "url": "https://news.ycombinator.com/item?id=50860947"
-    }
-   ],
-   "score": 0.922,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a reliable way to create or view PDFX documents, but existing PDF tools do not support the PDFX format, leaving them unable to produce compliant, print-ready files."
-  },
-  {
-   "id": "2ae3a3bc",
-   "last_seen": "2026-12-10T09:12:13Z",
-   "mentions": 1,
-   "name": "Notify on new article publication",
-   "pain": 1.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "MisterMunchkin",
-     "author_url": "https://news.ycombinator.com/user?id=MisterMunchkin",
-     "date": "2026-12-10T09:12:13Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "Her articles are really good, I wish there was a way to be notified when they come out. I've really enjoyed reading these, there's a lot of talent there.",
-     "url": "https://news.ycombinator.com/item?id=50835612"
-    }
-   ],
-   "score": 0.852,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want instant alerts when new articles appear, but existing tools either lack real‑time notifications or provide overly generic updates that miss relevant content."
-  },
-  {
-   "id": "9c1283f4",
-   "last_seen": "2026-11-25T05:04:39Z",
-   "mentions": 1,
-   "name": "Private long-range spectrum access",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "dccoolgai",
-     "author_url": "https://news.ycombinator.com/user?id=dccoolgai",
-     "date": "2026-11-25T05:04:39Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…comms and LORA which suffers from the \"tragedy of commons\" noted... I wish there was spectrum that could be used for private long-range that would be accessible with a basic license or something...",
-     "url": "https://news.ycombinator.com/item?id=50638718"
-    }
-   ],
-   "score": 0.804,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need affordable, reliable private spectrum for long-range communications, but existing licensed bands are costly, congested, and limited in coverage, while unlicensed bands suffer interference and regulatory constraints."
+   "summary": "Users want a way to download audiobooks for offline listening without Audible’s restrictive download options, but existing alternatives are either costly, limited in format, or lack reliable offline support."
   }
  ],
  "stats": {
-  "needs_found": 123,
-  "needs_in_window": 37,
-  "posts_classified": 259,
-  "problems_in_window": 37
+  "needs_found": 126,
+  "needs_in_window": 38,
+  "posts_classified": 262,
+  "problems_in_window": 38
  },
- "updated_at": "2026-12-13T15:00:00Z",
+ "updated_at": "2026-12-14T16:00:00Z",
  "window_days": 30
 }

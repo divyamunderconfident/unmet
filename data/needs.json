@@ -1597,5 +1597,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50870197"
+ },
+ {
+  "author": "harmonicasphere",
+  "author_url": "https://news.ycombinator.com/user?id=harmonicasphere",
+  "created_at": 1797183938,
+  "id": "hn:50879068",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Need a distinct local time format separate from UTC",
+  "quote": "I wish there was a universally recognized format and semantic for local time that felt distinct from UTC time. It is a little bit annoying to have to re-compute UTC offsets, even if it's unambiguous. It'd be nice if you had several times…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50879068"
+ },
+ {
+  "author": "Forgeties79",
+  "author_url": "https://news.ycombinator.com/user?id=Forgeties79",
+  "created_at": 1797212591,
+  "id": "hn:50883950",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Selective LLM usage for known tasks",
+  "quote": "…is so much learning that happens, as frustrating as it could be at times. I wish there was a way to only use LLMs for things I have already mostly or entirely figured out. That's not as easy of a litmus test as you would think",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50883950"
+ },
+ {
+  "author": "spiritanand",
+  "author_url": "https://news.ycombinator.com/user?id=spiritanand",
+  "created_at": 1797254188,
+  "id": "hn:50889455",
+  "pain": 3,
+  "pay_signal": false,
+  "problem": "Open agent-native phone OS",
+  "quote": "Ask HN: Why is there no open, agent-native phone OS yet?. On my laptop, my agents can do almost anything. Even for the simplest things, like changing the background or managing windows, I use agents. However, on my phone (I use Android and…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50889455"
  }
 ]
