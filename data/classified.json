@@ -1505,6 +1505,12 @@
   "pay_signal": false,
   "problem": "Open agent-native phone OS"
  },
+ "hn:50897586": {
+  "is_need": true,
+  "pain": 3,
+  "pay_signal": true,
+  "problem": "Delayed payouts for GitHub Sponsors"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

@@ -1636,5 +1636,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50889455"
+ },
+ {
+  "author": "tadhglewis",
+  "author_url": "https://news.ycombinator.com/user?id=tadhglewis",
+  "created_at": 1797284515,
+  "id": "hn:50897586",
+  "pain": 3,
+  "pay_signal": true,
+  "problem": "Delayed payouts for GitHub Sponsors",
+  "quote": "…accounts approved if they need additional approval after receiving a payment? Why is there no visibility in the dashboard that you won't receive payments yet? It is unacceptable that people are donating to open source and the dev isn't…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50897586"
  }
 ]
