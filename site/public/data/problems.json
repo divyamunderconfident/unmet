@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 4.289,
+   "score": 4.15,
    "sources": [
     "hn"
    ],
@@ -44,11 +44,11 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.81,
+   "score": 2.719,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lock out third‑party agents or require complex workarounds."
+   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
   },
   {
    "id": "16dbfa15",
@@ -69,7 +69,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.29,
+   "score": 2.215,
    "sources": [
     "hn"
    ],
@@ -94,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 2.051,
+   "score": 1.984,
    "sources": [
     "hn"
    ],
@@ -119,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.829,
+   "score": 1.77,
    "sources": [
     "hn"
    ],
@@ -144,7 +144,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.799,
+   "score": 1.741,
    "sources": [
     "hn"
    ],
@@ -169,11 +169,11 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.728,
+   "score": 1.672,
    "sources": [
     "hn"
    ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague and insufficient."
   },
   {
    "id": "a01e7603",
@@ -194,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.655,
+   "score": 1.601,
    "sources": [
     "hn"
    ],
@@ -219,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.593,
+   "score": 1.541,
    "sources": [
     "hn"
    ],
@@ -244,11 +244,11 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.557,
+   "score": 1.507,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pets’ medical records in a deidentified, aggregated format to monitor health trends, but current systems either restrict access to vets or fail to provide privacy‑preserving data sharing options."
+   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
   },
   {
    "id": "6f4cf85a",
@@ -269,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.551,
+   "score": 1.5,
    "sources": [
     "hn"
    ],
@@ -294,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.338,
+   "score": 1.295,
    "sources": [
     "hn"
    ],
@@ -319,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.26,
+   "score": 1.219,
    "sources": [
     "hn"
    ],
@@ -344,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.177,
+   "score": 1.139,
    "sources": [
     "hn"
    ],
@@ -369,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.168,
+   "score": 1.13,
    "sources": [
     "hn"
    ],
@@ -394,7 +394,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.154,
+   "score": 1.117,
    "sources": [
     "hn"
    ],
@@ -404,7 +404,7 @@
    "id": "d2f917e2",
    "last_seen": "2026-12-04T01:16:18Z",
    "mentions": 1,
-   "name": "Require Yubikey for protected hosts",
+   "name": "Enforce Yubikey authentication for protected hosts",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -419,11 +419,11 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.114,
+   "score": 1.078,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to enforce Yubikey authentication on protected hosts, but existing solutions lack seamless integration and fail to guarantee enforcement across all access points."
+   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
   },
   {
    "id": "f3501e05",
@@ -444,11 +444,11 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.09,
+   "score": 1.055,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a simple way to convert 2D plan language into detailed terrain maps, but existing tools either lack support for the language or produce low‑quality, non‑editable outputs."
+   "summary": "Users need to convert 2D plan language into detailed terrain maps, but existing tools either lack direct support for the language or produce low‑quality, non‑interactive outputs."
   },
   {
    "id": "9f3ba2cf",
@@ -469,7 +469,7 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.034,
+   "score": 1.0,
    "sources": [
     "hn"
    ],
@@ -494,7 +494,7 @@
      "url": "https://news.ycombinator.com/item?id=50712650"
     }
    ],
-   "score": 0.976,
+   "score": 0.945,
    "sources": [
     "hn"
    ],
@@ -504,9 +504,9 @@
  "stats": {
   "needs_found": 127,
   "needs_in_window": 39,
-  "posts_classified": 263,
+  "posts_classified": 265,
   "problems_in_window": 39
  },
- "updated_at": "2026-12-15T21:00:00Z",
+ "updated_at": "2026-12-16T13:00:00Z",
  "window_days": 30
 }

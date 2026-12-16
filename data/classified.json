@@ -1511,6 +1511,18 @@
   "pay_signal": true,
   "problem": "Delayed payouts for GitHub Sponsors"
  },
+ "hn:50914991": {
+  "is_need": false,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50915260": {
+  "is_need": false,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
