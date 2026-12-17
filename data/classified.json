@@ -1523,6 +1523,12 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50919195": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing BASIC interpreter for pocket‑sized personal computers"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

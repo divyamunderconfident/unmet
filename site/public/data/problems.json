@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 4.15,
+   "score": 3.998,
    "sources": [
     "hn"
    ],
@@ -44,7 +44,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.719,
+   "score": 2.62,
    "sources": [
     "hn"
    ],
@@ -69,11 +69,36 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.215,
+   "score": 2.135,
    "sources": [
     "hn"
    ],
    "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+  },
+  {
+   "id": "bea94ef1",
+   "last_seen": "2026-12-16T13:17:47Z",
+   "mentions": 1,
+   "name": "No BASIC interpreter on pocket PCs",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "tosapple",
+     "author_url": "https://news.ycombinator.com/user?id=tosapple",
+     "date": "2026-12-16T13:17:47Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…evolving over the phone landscape, these are pocket sized personal computers why is there no BASIC interpreter?",
+     "url": "https://news.ycombinator.com/item?id=50919195"
+    }
+   ],
+   "score": 1.928,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want a lightweight BASIC interpreter for pocket‑sized personal computers, but existing options are either too large, unsupported, or unavailable for these devices."
   },
   {
    "id": "cf5d3bb6",
@@ -94,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.984,
+   "score": 1.912,
    "sources": [
     "hn"
    ],
@@ -119,7 +144,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.77,
+   "score": 1.705,
    "sources": [
     "hn"
    ],
@@ -144,7 +169,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.741,
+   "score": 1.677,
    "sources": [
     "hn"
    ],
@@ -169,11 +194,11 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.672,
+   "score": 1.611,
    "sources": [
     "hn"
    ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague and insufficient."
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
   },
   {
    "id": "a01e7603",
@@ -194,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.601,
+   "score": 1.543,
    "sources": [
     "hn"
    ],
@@ -219,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.541,
+   "score": 1.485,
    "sources": [
     "hn"
    ],
@@ -244,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.507,
+   "score": 1.452,
    "sources": [
     "hn"
    ],
@@ -269,11 +294,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.5,
+   "score": 1.446,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
+   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing resources are fragmented, outdated, or overly theoretical."
   },
   {
    "id": "5fac0aef",
@@ -294,7 +319,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.295,
+   "score": 1.248,
    "sources": [
     "hn"
    ],
@@ -319,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.219,
+   "score": 1.174,
    "sources": [
     "hn"
    ],
@@ -344,11 +369,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.139,
+   "score": 1.097,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
   },
   {
    "id": "f69ea651",
@@ -369,7 +394,7 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.13,
+   "score": 1.089,
    "sources": [
     "hn"
    ],
@@ -394,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.117,
+   "score": 1.076,
    "sources": [
     "hn"
    ],
@@ -419,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.078,
+   "score": 1.038,
    "sources": [
     "hn"
    ],
@@ -444,11 +469,11 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.055,
+   "score": 1.016,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to convert 2D plan language into detailed terrain maps, but existing tools either lack direct support for the language or produce low‑quality, non‑interactive outputs."
+   "summary": "Users need a simple way to convert 2D plan language into detailed terrain maps, but existing tools either lack support for the language or produce low‑quality, non‑editable outputs."
   },
   {
    "id": "9f3ba2cf",
@@ -469,44 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50728550"
     }
    ],
-   "score": 1.0,
+   "score": 0.964,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, long‑term software factory solution, but existing products are often immature, short‑lived, or lack sustained support."
-  },
-  {
-   "id": "50d828dc",
-   "last_seen": "2026-12-01T09:24:50Z",
-   "mentions": 1,
-   "name": "GPU services lacking dedicated servers",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "nylonstrung",
-     "author_url": "https://news.ycombinator.com/user?id=nylonstrung",
-     "date": "2026-12-01T09:24:50Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "This is dope but I wish there was more in the way of general GPU offerings (without dedicated servers) as opposed to inference of specific models. The foundational layer is more interesting to me than this use case",
-     "url": "https://news.ycombinator.com/item?id=50712650"
-    }
-   ],
-   "score": 0.945,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need reliable, isolated GPU compute but current shared‑GPU offerings suffer from performance variability, security risks, and limited control."
   }
  ],
  "stats": {
-  "needs_found": 127,
+  "needs_found": 128,
   "needs_in_window": 39,
-  "posts_classified": 265,
+  "posts_classified": 266,
   "problems_in_window": 39
  },
- "updated_at": "2026-12-16T13:00:00Z",
+ "updated_at": "2026-12-17T07:00:00Z",
  "window_days": 30
 }

@@ -1649,5 +1649,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50897586"
+ },
+ {
+  "author": "tosapple",
+  "author_url": "https://news.ycombinator.com/user?id=tosapple",
+  "created_at": 1797427067,
+  "id": "hn:50919195",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing BASIC interpreter for pocket‑sized personal computers",
+  "quote": "…evolving over the phone landscape, these are pocket sized personal computers why is there no BASIC interpreter?",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50919195"
  }
 ]
