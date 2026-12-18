@@ -19,11 +19,11 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 3.998,
+   "score": 3.805,
    "sources": [
     "hn"
    ],
-   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors often delays payouts, leaving creators unable to cover expenses."
   },
   {
    "id": "1eb59474",
@@ -44,7 +44,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.62,
+   "score": 2.493,
    "sources": [
     "hn"
    ],
@@ -69,11 +69,36 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 2.135,
+   "score": 2.031,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
+  },
+  {
+   "id": "ec07b551",
+   "last_seen": "2026-12-17T10:03:19Z",
+   "mentions": 1,
+   "name": "Missing block feature and push notifications",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "peterburkimsher",
+     "author_url": "https://news.ycombinator.com/user?id=peterburkimsher",
+     "date": "2026-12-17T10:03:19Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…or Push Notifications so we can have an app on the Play Store). But if you're looking for a way to make friends on the Internet and then meet them in real life for activities that are not hooking up, I'd recommend giving it a look.",
+     "url": "https://news.ycombinator.com/item?id=50933491"
+    }
+   ],
+   "score": 1.915,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to block unwanted contacts and receive timely push alerts, but the current app lacks both functionalities."
   },
   {
    "id": "bea94ef1",
@@ -94,7 +119,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.928,
+   "score": 1.835,
    "sources": [
     "hn"
    ],
@@ -119,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.912,
+   "score": 1.819,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+   "summary": "Developers need a reliable, legally recognized method to prove they independently created software, but existing timestamps, version control logs, and code repositories lack the formal evidence required for intellectual property disputes."
   },
   {
    "id": "217077f4",
@@ -144,11 +169,11 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.705,
+   "score": 1.623,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage on every prompt or require manual, error‑prone configuration, leaving no easy way to selectively enable or disable LLMs for specific tasks."
   },
   {
    "id": "48e98c5b",
@@ -169,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.677,
+   "score": 1.596,
    "sources": [
     "hn"
    ],
@@ -194,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.611,
+   "score": 1.533,
    "sources": [
     "hn"
    ],
@@ -219,7 +244,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.543,
+   "score": 1.468,
    "sources": [
     "hn"
    ],
@@ -244,7 +269,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.485,
+   "score": 1.413,
    "sources": [
     "hn"
    ],
@@ -269,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.452,
+   "score": 1.382,
    "sources": [
     "hn"
    ],
@@ -279,7 +304,7 @@
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Lack of authoritative AI software factory textbook",
+   "name": "Lack of authoritative textbook on AI-driven software factories",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -294,11 +319,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.446,
+   "score": 1.376,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing resources are fragmented, outdated, or overly theoretical."
+   "summary": "Developers and researchers need a comprehensive, up-to-date guide that covers theory, best practices, and real-world case studies, but existing resources are fragmented, outdated, or too narrow in scope."
   },
   {
    "id": "5fac0aef",
@@ -319,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.248,
+   "score": 1.188,
    "sources": [
     "hn"
    ],
@@ -344,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.174,
+   "score": 1.118,
    "sources": [
     "hn"
    ],
@@ -369,11 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50660997"
     }
    ],
-   "score": 1.097,
+   "score": 1.044,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
+   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, leading to echo chambers and limited exposure."
   },
   {
    "id": "f69ea651",
@@ -394,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50658961"
     }
    ],
-   "score": 1.089,
+   "score": 1.037,
    "sources": [
     "hn"
    ],
@@ -419,17 +444,17 @@
      "url": "https://news.ycombinator.com/item?id=50764921"
     }
    ],
-   "score": 1.076,
+   "score": 1.024,
    "sources": [
     "hn"
    ],
-   "summary": "Job seekers want a reliable way to filter out spam applications on HN Jobs, but current options lack automated spam detection and require manual review, leading to wasted time and clutter."
+   "summary": "Job seekers and employers want a reliable way to filter out spam applications, but current HN Jobs lacks robust verification or automated spam detection, leading to wasted time and cluttered listings."
   },
   {
    "id": "d2f917e2",
    "last_seen": "2026-12-04T01:16:18Z",
    "mentions": 1,
-   "name": "Enforce Yubikey authentication for protected hosts",
+   "name": "Require Yubikey for protected hosts",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -444,11 +469,11 @@
      "url": "https://news.ycombinator.com/item?id=50755037"
     }
    ],
-   "score": 1.038,
+   "score": 0.988,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to require Yubikey two‑factor login on protected hosts, but existing solutions either lack integration with their host management or fail to enforce it consistently across all access points."
+   "summary": "Users need to enforce Yubikey authentication on protected hosts, but existing solutions lack seamless integration and fail to guarantee enforcement across all access points."
   },
   {
    "id": "f3501e05",
@@ -469,44 +494,19 @@
      "url": "https://news.ycombinator.com/item?id=50746641"
     }
    ],
-   "score": 1.016,
+   "score": 0.967,
    "sources": [
     "hn"
    ],
    "summary": "Users need a simple way to convert 2D plan language into detailed terrain maps, but existing tools either lack support for the language or produce low‑quality, non‑editable outputs."
-  },
-  {
-   "id": "9f3ba2cf",
-   "last_seen": "2026-12-02T13:05:10Z",
-   "mentions": 1,
-   "name": "No mature long‑lived software factory",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "williamdclt",
-     "author_url": "https://news.ycombinator.com/user?id=williamdclt",
-     "date": "2026-12-02T13:05:10Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "Sure. A common discussion I have with other engineers is \"why is there no 'serious' software factory, seemingly little investment in a serious software factory product\": it's because evolution of AI these days is so fast that whatever you…",
-     "url": "https://news.ycombinator.com/item?id=50728550"
-    }
-   ],
-   "score": 0.964,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Developers need a reliable, long‑term software factory solution, but existing products are often immature, short‑lived, or lack sustained support."
   }
  ],
  "stats": {
-  "needs_found": 128,
-  "needs_in_window": 39,
-  "posts_classified": 266,
-  "problems_in_window": 39
+  "needs_found": 129,
+  "needs_in_window": 40,
+  "posts_classified": 267,
+  "problems_in_window": 40
  },
- "updated_at": "2026-12-17T07:00:00Z",
+ "updated_at": "2026-12-18T07:00:00Z",
  "window_days": 30
 }

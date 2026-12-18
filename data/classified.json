@@ -1529,6 +1529,12 @@
   "pay_signal": false,
   "problem": "Missing BASIC interpreter for pocket‑sized personal computers"
  },
+ "hn:50933491": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing block feature and push notifications for app"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

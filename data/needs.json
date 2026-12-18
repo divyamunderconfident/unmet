@@ -1662,5 +1662,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50919195"
+ },
+ {
+  "author": "peterburkimsher",
+  "author_url": "https://news.ycombinator.com/user?id=peterburkimsher",
+  "created_at": 1797501799,
+  "id": "hn:50933491",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing block feature and push notifications for app",
+  "quote": "…or Push Notifications so we can have an app on the Play Store). But if you're looking for a way to make friends on the Internet and then meet them in real life for activities that are not hooking up, I'd recommend giving it a look.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50933491"
  }
 ]
