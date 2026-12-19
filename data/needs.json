@@ -1675,5 +1675,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50933491"
+ },
+ {
+  "author": "imzadi",
+  "author_url": "https://news.ycombinator.com/user?id=imzadi",
+  "created_at": 1797617365,
+  "id": "hn:50955057",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Better maps app compatible with Android Auto",
+  "quote": "I use magic earth for maps. It's decent but I wish there was something better that also worked with android auto.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50955057"
+ },
+ {
+  "author": "charcircuit",
+  "author_url": "https://news.ycombinator.com/user?id=charcircuit",
+  "created_at": 1797628370,
+  "id": "hn:50957359",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Robust metric for model intelligence per second",
+  "quote": "I wish there was a better metric like intelligence per second that couldn't be gamed by quantizing models or doing the math slightly wrong to go faster.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50957359"
+ },
+ {
+  "author": "robwayne",
+  "author_url": "https://news.ycombinator.com/user?id=robwayne",
+  "created_at": 1797646559,
+  "id": "hn:50960547",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Alternative platform for hobbyist musicians",
+  "quote": "…YT full-time, or musicians. Probably too aggressive for most folks, though. I wish there was a real alternative platform, but until one exists where hobbyists and musicians _actually_ post, I make due with the heavy-handed curation!",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50960547"
  }
 ]

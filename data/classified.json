@@ -1535,6 +1535,36 @@
   "pay_signal": false,
   "problem": "Missing block feature and push notifications for app"
  },
+ "hn:50955057": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Better maps app compatible with Android Auto"
+ },
+ "hn:50956280": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:50957359": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Robust metric for model intelligence per second"
+ },
+ "hn:50960547": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Alternative platform for hobbyist musicians"
+ },
+ "hn:50961096": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
