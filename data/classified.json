@@ -1565,6 +1565,24 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:50963675": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Volunteer Kanban board for open models"
+ },
+ "hn:50971123": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Normal mind simulator"
+ },
+ "hn:50973199": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "More content like this"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

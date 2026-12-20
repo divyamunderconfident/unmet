@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 3.621,
+   "score": 3.446,
    "sources": [
     "hn"
    ],
@@ -44,11 +44,36 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.373,
+   "score": 2.258,
    "sources": [
     "hn"
    ],
    "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
+  },
+  {
+   "id": "4ddeec71",
+   "last_seen": "2026-12-19T10:30:34Z",
+   "mentions": 1,
+   "name": "Volunteer Kanban board for open models",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "jubilee33",
+     "author_url": "https://news.ycombinator.com/user?id=jubilee33",
+     "date": "2026-12-19T10:30:34Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…of project, and open robotics, I would be willing to work on for free however. I wish there was some sort of volunteer Kanban board for it.",
+     "url": "https://news.ycombinator.com/item?id=50963675"
+    }
+   ],
+   "score": 1.917,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Open model contributors need a collaborative task board that supports volunteer coordination and open‑source workflows, but existing Kanban tools lack integration with open model communities and volunteer‑specific features."
   },
   {
    "id": "0d061fbf",
@@ -69,7 +94,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.981,
+   "score": 1.885,
    "sources": [
     "hn"
    ],
@@ -79,7 +104,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Robust model intelligence per second",
+   "name": "Metric for model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -94,11 +119,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.96,
+   "score": 1.865,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
+   "summary": "Users need a reliable way to evaluate a model’s intelligence relative to its processing speed, but existing benchmarks focus on either accuracy or latency alone and fail to combine both dimensions."
   },
   {
    "id": "eca0487d",
@@ -119,11 +144,11 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.948,
+   "score": 1.854,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate smoothly or provide incomplete features."
+   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate properly or provide subpar performance."
   },
   {
    "id": "16dbfa15",
@@ -144,11 +169,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.933,
+   "score": 1.84,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
   },
   {
    "id": "ec07b551",
@@ -169,7 +194,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.823,
+   "score": 1.735,
    "sources": [
     "hn"
    ],
@@ -194,7 +219,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.746,
+   "score": 1.662,
    "sources": [
     "hn"
    ],
@@ -219,11 +244,11 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.731,
+   "score": 1.648,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
+   "summary": "Developers need a reliable, legally recognized method to prove they independently created software, but existing timestamps, version control logs, and code repositories lack the formal evidence required for intellectual property disputes."
   },
   {
    "id": "217077f4",
@@ -244,11 +269,11 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.545,
+   "score": 1.47,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage on every prompt or require manual, error‑prone configuration, leaving no easy way to selectively enable or disable LLMs for specific tasks."
   },
   {
    "id": "48e98c5b",
@@ -269,7 +294,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.519,
+   "score": 1.446,
    "sources": [
     "hn"
    ],
@@ -294,11 +319,11 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.459,
+   "score": 1.388,
    "sources": [
     "hn"
    ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague and insufficient."
   },
   {
    "id": "a01e7603",
@@ -319,7 +344,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.397,
+   "score": 1.33,
    "sources": [
     "hn"
    ],
@@ -344,7 +369,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.345,
+   "score": 1.28,
    "sources": [
     "hn"
    ],
@@ -369,11 +394,11 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.315,
+   "score": 1.251,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pet’s medical records, but current veterinary systems restrict access and lack privacy‑compliant sharing options."
+   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
   },
   {
    "id": "6f4cf85a",
@@ -394,7 +419,7 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.309,
+   "score": 1.246,
    "sources": [
     "hn"
    ],
@@ -419,7 +444,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.13,
+   "score": 1.076,
    "sources": [
     "hn"
    ],
@@ -444,69 +469,44 @@
      "url": "https://news.ycombinator.com/item?id=50783433"
     }
    ],
-   "score": 1.064,
+   "score": 1.012,
    "sources": [
     "hn"
    ],
    "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lack up‑to‑date algorithm support."
   },
   {
-   "id": "b3ac8b23",
-   "last_seen": "2026-11-26T23:25:34Z",
+   "id": "be6e5531",
+   "last_seen": "2026-12-20T03:40:12Z",
    "mentions": 1,
-   "name": "YouTube recommendation diversity",
-   "pain": 2.0,
-   "pay_signal": true,
+   "name": "Insufficient similar content",
+   "pain": 1.0,
+   "pay_signal": false,
    "people": 1,
    "quotes": [
     {
-     "author": "lilbigdoot",
-     "author_url": "https://news.ycombinator.com/user?id=lilbigdoot",
-     "date": "2026-11-26T23:25:34Z",
+     "author": "ipunchghosts",
+     "author_url": "https://news.ycombinator.com/user?id=ipunchghosts",
+     "date": "2026-12-20T03:40:12Z",
      "site": "Hacker News",
      "source": "hn",
-     "text": "…thing for me is the recommendation algorithm doesn't provide an experience I would pay for. It consistently pigeon holes every account I have into the same handful of consistently recommended creators and topics and the same videos over…",
-     "url": "https://news.ycombinator.com/item?id=50660997"
+     "text": "I live this kind of content. I wish there was more content like this. The AI generated stuff is okay sometimes but I find the topics they cover benal.",
+     "url": "https://news.ycombinator.com/item?id=50973199"
     }
    ],
-   "score": 0.994,
+   "score": 0.993,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a broader mix of content, but current algorithms over‑personalize, showing similar videos and limiting exposure to new topics."
-  },
-  {
-   "id": "f69ea651",
-   "last_seen": "2026-11-26T19:49:59Z",
-   "mentions": 1,
-   "name": "Create YouTube account without phone verification",
-   "pain": 2.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "aniviacat",
-     "author_url": "https://news.ycombinator.com/user?id=aniviacat",
-     "date": "2026-11-26T19:49:59Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I would pay for YouTube Premium if Google let me create an account without providing (and verifying) a phone number. For me, it is not the money that is the issue. The issue is that Google abuses the account for user-hostile behavior, like…",
-     "url": "https://news.ycombinator.com/item?id=50658961"
-    }
-   ],
-   "score": 0.986,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to sign up for YouTube without providing a phone number, but Google’s current verification process mandates a phone to complete account creation."
+   "summary": "Users want more posts like this, but current offerings lack comparable material."
   }
  ],
  "stats": {
-  "needs_found": 132,
+  "needs_found": 135,
   "needs_in_window": 41,
-  "posts_classified": 272,
+  "posts_classified": 275,
   "problems_in_window": 41
  },
- "updated_at": "2026-12-19T07:00:00Z",
+ "updated_at": "2026-12-20T07:00:00Z",
  "window_days": 30
 }

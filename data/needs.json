@@ -1714,5 +1714,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50960547"
+ },
+ {
+  "author": "jubilee33",
+  "author_url": "https://news.ycombinator.com/user?id=jubilee33",
+  "created_at": 1797676234,
+  "id": "hn:50963675",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Volunteer Kanban board for open models",
+  "quote": "…of project, and open robotics, I would be willing to work on for free however. I wish there was some sort of volunteer Kanban board for it.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50963675"
+ },
+ {
+  "author": "znkr",
+  "author_url": "https://news.ycombinator.com/user?id=znkr",
+  "created_at": 1797720509,
+  "id": "hn:50971123",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Normal mind simulator",
+  "quote": "I wish there was a normal mind simulator?",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50971123"
+ },
+ {
+  "author": "ipunchghosts",
+  "author_url": "https://news.ycombinator.com/user?id=ipunchghosts",
+  "created_at": 1797738012,
+  "id": "hn:50973199",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "More content like this",
+  "quote": "I live this kind of content. I wish there was more content like this. The AI generated stuff is okay sometimes but I find the topics they cover benal.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50973199"
  }
 ]
