@@ -1753,5 +1753,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50973199"
+ },
+ {
+  "author": "swingboy",
+  "author_url": "https://news.ycombinator.com/user?id=swingboy",
+  "created_at": 1797763265,
+  "id": "hn:50975428",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Subscription usage efficiency metric",
+  "quote": "…Sol” but there is no 6.3 Sol. I am assuming you mean Astra. On another note: I wish there was a good source for subscription usage efficiency. Everything is always API pricing. We need a usage-per-task or something.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50975428"
+ },
+ {
+  "author": "ValentineC",
+  "author_url": "https://news.ycombinator.com/user?id=ValentineC",
+  "created_at": 1797791208,
+  "id": "hn:50979947",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Subscription usage efficiency metric",
+  "quote": "> On another note: I wish there was a good source for subscription usage efficiency. Everything is always API pricing. We need a usage-per-task or something. I wish there was too, but I think subscription allowances are pretty much a…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50979947"
+ },
+ {
+  "author": "tinapleez",
+  "author_url": "https://news.ycombinator.com/user?id=tinapleez",
+  "created_at": 1797816413,
+  "id": "hn:50984014",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Longer drawing time",
+  "quote": "Really cute. I wish there was more time allowed to finish my drawing.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50984014"
  }
 ]

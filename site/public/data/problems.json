@@ -1,6 +1,40 @@
 {
  "problems": [
   {
+   "id": "20e22acf",
+   "last_seen": "2026-12-20T18:26:48Z",
+   "mentions": 2,
+   "name": "Subscription usage efficiency metric",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 2,
+   "quotes": [
+    {
+     "author": "ValentineC",
+     "author_url": "https://news.ycombinator.com/user?id=ValentineC",
+     "date": "2026-12-20T18:26:48Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "> On another note: I wish there was a good source for subscription usage efficiency. Everything is always API pricing. We need a usage-per-task or something. I wish there was too, but I think subscription allowances are pretty much a…",
+     "url": "https://news.ycombinator.com/item?id=50979947"
+    },
+    {
+     "author": "swingboy",
+     "author_url": "https://news.ycombinator.com/user?id=swingboy",
+     "date": "2026-12-20T10:41:05Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…Sol” but there is no 6.3 Sol. I am assuming you mean Astra. On another note: I wish there was a good source for subscription usage efficiency. Everything is always API pricing. We need a usage-per-task or something.",
+     "url": "https://news.ycombinator.com/item?id=50975428"
+    }
+   ],
+   "score": 3.859,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need a clear, actionable metric to assess how effectively they use subscription services, but current tools lack granular data and actionable insights."
+  },
+  {
    "id": "7ff44dde",
    "last_seen": "2026-12-14T21:41:55Z",
    "mentions": 1,
@@ -19,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 3.446,
+   "score": 3.273,
    "sources": [
     "hn"
    ],
@@ -44,7 +78,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.258,
+   "score": 2.145,
    "sources": [
     "hn"
    ],
@@ -54,7 +88,7 @@
    "id": "4ddeec71",
    "last_seen": "2026-12-19T10:30:34Z",
    "mentions": 1,
-   "name": "Volunteer Kanban board for open models",
+   "name": "Volunteer Kanban for open model projects",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -69,11 +103,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.917,
+   "score": 1.821,
    "sources": [
     "hn"
    ],
-   "summary": "Open model contributors need a collaborative task board that supports volunteer coordination and open‑source workflows, but existing Kanban tools lack integration with open model communities and volunteer‑specific features."
+   "summary": "Volunteers need a dedicated Kanban board to coordinate tasks on open model initiatives, but existing generic tools lack domain‑specific features and workflow support for open model collaboration."
   },
   {
    "id": "0d061fbf",
@@ -94,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.885,
+   "score": 1.79,
    "sources": [
     "hn"
    ],
@@ -104,7 +138,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Metric for model intelligence per second",
+   "name": "Robust model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -119,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.865,
+   "score": 1.772,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to evaluate a model’s intelligence relative to its processing speed, but existing benchmarks focus on either accuracy or latency alone and fail to combine both dimensions."
+   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
   },
   {
    "id": "eca0487d",
@@ -144,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.854,
+   "score": 1.76,
    "sources": [
     "hn"
    ],
@@ -169,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.84,
+   "score": 1.747,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
+   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
   },
   {
    "id": "ec07b551",
@@ -194,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.735,
+   "score": 1.648,
    "sources": [
     "hn"
    ],
@@ -219,7 +253,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.662,
+   "score": 1.579,
    "sources": [
     "hn"
    ],
@@ -244,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.648,
+   "score": 1.565,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a reliable, legally recognized method to prove they independently created software, but existing timestamps, version control logs, and code repositories lack the formal evidence required for intellectual property disputes."
+   "summary": "Developers need a reliable, tamper‑proof method to prove they independently created software, but existing timestamps, version control logs, and patent filings are often ambiguous, vulnerable to manipulation, or legally inadequate."
   },
   {
    "id": "217077f4",
@@ -269,11 +303,11 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.47,
+   "score": 1.396,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage on every prompt or require manual, error‑prone configuration, leaving no easy way to selectively enable or disable LLMs for specific tasks."
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
   },
   {
    "id": "48e98c5b",
@@ -294,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.446,
+   "score": 1.373,
    "sources": [
     "hn"
    ],
@@ -319,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.388,
+   "score": 1.319,
    "sources": [
     "hn"
    ],
@@ -344,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.33,
+   "score": 1.263,
    "sources": [
     "hn"
    ],
@@ -369,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.28,
+   "score": 1.216,
    "sources": [
     "hn"
    ],
@@ -394,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.251,
+   "score": 1.189,
    "sources": [
     "hn"
    ],
@@ -404,7 +438,7 @@
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Lack of authoritative textbook on AI-driven software factories",
+   "name": "Lack of authoritative AI software factory textbook",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -419,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.246,
+   "score": 1.183,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up-to-date guide that covers theory, best practices, and real-world case studies, but existing resources are fragmented, outdated, or too narrow in scope."
+   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
   },
   {
    "id": "5fac0aef",
@@ -444,69 +478,44 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.076,
+   "score": 1.022,
    "sources": [
     "hn"
    ],
    "summary": "Users need a comprehensive, comparative list of Rust JSON parsers and alternatives, as existing resources are fragmented and lack clear guidance."
   },
   {
-   "id": "6f3110a5",
-   "last_seen": "2026-12-06T12:55:02Z",
+   "id": "cea8c6ee",
+   "last_seen": "2026-12-21T01:26:53Z",
    "mentions": 1,
-   "name": "Auto-update SSH config for PQC algorithms",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "YesThatTom2",
-     "author_url": "https://news.ycombinator.com/user?id=YesThatTom2",
-     "date": "2026-12-06T12:55:02Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it's ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do…",
-     "url": "https://news.ycombinator.com/item?id=50783433"
-    }
-   ],
-   "score": 1.012,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a tool that automatically updates SSH configuration to use the latest post‑quantum cryptography algorithms, but existing solutions require manual edits or lack up‑to‑date algorithm support."
-  },
-  {
-   "id": "be6e5531",
-   "last_seen": "2026-12-20T03:40:12Z",
-   "mentions": 1,
-   "name": "Insufficient similar content",
+   "name": "Extended drawing time",
    "pain": 1.0,
    "pay_signal": false,
    "people": 1,
    "quotes": [
     {
-     "author": "ipunchghosts",
-     "author_url": "https://news.ycombinator.com/user?id=ipunchghosts",
-     "date": "2026-12-20T03:40:12Z",
+     "author": "tinapleez",
+     "author_url": "https://news.ycombinator.com/user?id=tinapleez",
+     "date": "2026-12-21T01:26:53Z",
      "site": "Hacker News",
      "source": "hn",
-     "text": "I live this kind of content. I wish there was more content like this. The AI generated stuff is okay sometimes but I find the topics they cover benal.",
-     "url": "https://news.ycombinator.com/item?id=50973199"
+     "text": "Really cute. I wish there was more time allowed to finish my drawing.",
+     "url": "https://news.ycombinator.com/item?id=50984014"
     }
    ],
-   "score": 0.993,
+   "score": 0.987,
    "sources": [
     "hn"
    ],
-   "summary": "Users want more posts like this, but current offerings lack comparable material."
+   "summary": "Users need quicker rendering of drawings, but existing software takes too long, causing delays."
   }
  ],
  "stats": {
-  "needs_found": 135,
-  "needs_in_window": 41,
-  "posts_classified": 275,
+  "needs_found": 138,
+  "needs_in_window": 42,
+  "posts_classified": 279,
   "problems_in_window": 41
  },
- "updated_at": "2026-12-20T07:00:00Z",
+ "updated_at": "2026-12-21T08:00:00Z",
  "window_days": 30
 }
