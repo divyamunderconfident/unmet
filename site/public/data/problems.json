@@ -28,7 +28,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 3.859,
+   "score": 3.672,
    "sources": [
     "hn"
    ],
@@ -53,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 3.273,
+   "score": 3.115,
    "sources": [
     "hn"
    ],
@@ -78,11 +78,11 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.145,
+   "score": 2.041,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
+   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lock out third‑party agents or require complex workarounds."
   },
   {
    "id": "4ddeec71",
@@ -103,11 +103,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.821,
+   "score": 1.733,
    "sources": [
     "hn"
    ],
-   "summary": "Volunteers need a dedicated Kanban board to coordinate tasks on open model initiatives, but existing generic tools lack domain‑specific features and workflow support for open model collaboration."
+   "summary": "Volunteers need a dedicated Kanban board that tracks tasks, model versions, and community collaboration for open model initiatives, but existing generic tools lack these specialized features."
   },
   {
    "id": "0d061fbf",
@@ -128,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.79,
+   "score": 1.704,
    "sources": [
     "hn"
    ],
@@ -153,7 +153,7 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.772,
+   "score": 1.686,
    "sources": [
     "hn"
    ],
@@ -178,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.76,
+   "score": 1.675,
    "sources": [
     "hn"
    ],
@@ -203,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.747,
+   "score": 1.663,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a content management system that supports git-based version control without requiring engineering knowledge, but existing solutions either demand technical expertise or omit git integration altogether."
   },
   {
    "id": "ec07b551",
@@ -228,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.648,
+   "score": 1.568,
    "sources": [
     "hn"
    ],
@@ -253,7 +253,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.579,
+   "score": 1.502,
    "sources": [
     "hn"
    ],
@@ -278,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.565,
+   "score": 1.489,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a reliable, tamper‑proof method to prove they independently created software, but existing timestamps, version control logs, and patent filings are often ambiguous, vulnerable to manipulation, or legally inadequate."
+   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
   },
   {
    "id": "217077f4",
@@ -303,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.396,
+   "score": 1.329,
    "sources": [
     "hn"
    ],
@@ -328,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.373,
+   "score": 1.307,
    "sources": [
     "hn"
    ],
@@ -353,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.319,
+   "score": 1.255,
    "sources": [
     "hn"
    ],
@@ -378,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.263,
+   "score": 1.202,
    "sources": [
     "hn"
    ],
@@ -403,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.216,
+   "score": 1.157,
    "sources": [
     "hn"
    ],
@@ -428,17 +428,17 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.189,
+   "score": 1.131,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
+   "summary": "Pet owners want to view their pet's medical history, but current veterinary systems restrict access and lack deidentified data sharing."
   },
   {
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Lack of authoritative AI software factory textbook",
+   "name": "Missing authoritative textbook on AI‑driven software factories",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -453,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.183,
+   "score": 1.126,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing books are fragmented, outdated, or overly theoretical."
+   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
   },
   {
    "id": "5fac0aef",
@@ -478,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 1.022,
+   "score": 0.972,
    "sources": [
     "hn"
    ],
@@ -488,7 +488,7 @@
    "id": "cea8c6ee",
    "last_seen": "2026-12-21T01:26:53Z",
    "mentions": 1,
-   "name": "Extended drawing time",
+   "name": "Longer drawing time",
    "pain": 1.0,
    "pay_signal": false,
    "people": 1,
@@ -503,19 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50984014"
     }
    ],
-   "score": 0.987,
+   "score": 0.939,
    "sources": [
     "hn"
    ],
-   "summary": "Users need quicker rendering of drawings, but existing software takes too long, causing delays."
+   "summary": "Users need faster rendering of drawings, but current software is too slow, causing delays and frustration."
   }
  ],
  "stats": {
   "needs_found": 138,
-  "needs_in_window": 42,
-  "posts_classified": 279,
-  "problems_in_window": 41
+  "needs_in_window": 41,
+  "posts_classified": 283,
+  "problems_in_window": 40
  },
- "updated_at": "2026-12-21T08:00:00Z",
+ "updated_at": "2026-12-22T08:00:00Z",
  "window_days": 30
 }
