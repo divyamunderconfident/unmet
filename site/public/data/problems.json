@@ -28,7 +28,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 3.672,
+   "score": 3.495,
    "sources": [
     "hn"
    ],
@@ -53,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 3.115,
+   "score": 2.965,
    "sources": [
     "hn"
    ],
@@ -78,7 +78,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 2.041,
+   "score": 1.942,
    "sources": [
     "hn"
    ],
@@ -103,7 +103,7 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.733,
+   "score": 1.649,
    "sources": [
     "hn"
    ],
@@ -128,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.704,
+   "score": 1.621,
    "sources": [
     "hn"
    ],
@@ -138,7 +138,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Robust model intelligence per second",
+   "name": "Metric for model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -153,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.686,
+   "score": 1.605,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
+   "summary": "Users need a reliable way to quantify a model’s intelligence relative to its processing speed, but existing metrics either focus on accuracy or speed alone and fail to combine both dimensions."
   },
   {
    "id": "eca0487d",
@@ -178,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.675,
+   "score": 1.594,
    "sources": [
     "hn"
    ],
@@ -203,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.663,
+   "score": 1.583,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a content management system that supports git-based version control without requiring engineering knowledge, but existing solutions either demand technical expertise or omit git integration altogether."
+   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
   },
   {
    "id": "ec07b551",
@@ -228,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.568,
+   "score": 1.492,
    "sources": [
     "hn"
    ],
@@ -253,7 +253,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.502,
+   "score": 1.43,
    "sources": [
     "hn"
    ],
@@ -278,7 +278,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.489,
+   "score": 1.417,
    "sources": [
     "hn"
    ],
@@ -303,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.329,
+   "score": 1.264,
    "sources": [
     "hn"
    ],
@@ -328,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.307,
+   "score": 1.244,
    "sources": [
     "hn"
    ],
@@ -353,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.255,
+   "score": 1.194,
    "sources": [
     "hn"
    ],
@@ -378,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.202,
+   "score": 1.144,
    "sources": [
     "hn"
    ],
@@ -403,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.157,
+   "score": 1.101,
    "sources": [
     "hn"
    ],
@@ -428,17 +428,17 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.131,
+   "score": 1.076,
    "sources": [
     "hn"
    ],
-   "summary": "Pet owners want to view their pet's medical history, but current veterinary systems restrict access and lack deidentified data sharing."
+   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
   },
   {
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Missing authoritative textbook on AI‑driven software factories",
+   "name": "Lack of authoritative AI software factory textbook",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -453,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.126,
+   "score": 1.072,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a single, up‑to‑date, comprehensive guide to building AI‑driven software factories, but current resources are fragmented, outdated, or too narrowly focused to serve as a definitive reference."
+   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing resources are fragmented, outdated, or overly theoretical."
   },
   {
    "id": "5fac0aef",
@@ -478,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50798474"
     }
    ],
-   "score": 0.972,
+   "score": 0.925,
    "sources": [
     "hn"
    ],
@@ -488,7 +488,7 @@
    "id": "cea8c6ee",
    "last_seen": "2026-12-21T01:26:53Z",
    "mentions": 1,
-   "name": "Longer drawing time",
+   "name": "Extended drawing time",
    "pain": 1.0,
    "pay_signal": false,
    "people": 1,
@@ -503,19 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50984014"
     }
    ],
-   "score": 0.939,
+   "score": 0.894,
    "sources": [
     "hn"
    ],
-   "summary": "Users need faster rendering of drawings, but current software is too slow, causing delays and frustration."
+   "summary": "Users need quicker rendering of drawings, but existing software takes too long, causing delays."
   }
  ],
  "stats": {
   "needs_found": 138,
-  "needs_in_window": 41,
-  "posts_classified": 283,
-  "problems_in_window": 40
+  "needs_in_window": 40,
+  "posts_classified": 285,
+  "problems_in_window": 39
  },
- "updated_at": "2026-12-22T08:00:00Z",
+ "updated_at": "2026-12-23T08:00:00Z",
  "window_days": 30
 }
