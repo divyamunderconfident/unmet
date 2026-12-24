@@ -1643,6 +1643,42 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:51021885": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51023425": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Use self-hosted Hermes via CLI"
+ },
+ "hn:51023562": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Dark mode for Hacker News"
+ },
+ "hn:51027950": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Sort comments by upvotes"
+ },
+ "hn:51029324": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Weight sentiment by account age or karma"
+ },
+ "hn:51032774": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

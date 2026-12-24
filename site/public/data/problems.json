@@ -28,7 +28,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 3.495,
+   "score": 3.326,
    "sources": [
     "hn"
    ],
@@ -53,11 +53,61 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.965,
+   "score": 2.821,
    "sources": [
     "hn"
    ],
    "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+  },
+  {
+   "id": "a256daef",
+   "last_seen": "2026-12-23T19:46:39Z",
+   "mentions": 1,
+   "name": "Sort comments by upvotes",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "martinpw",
+     "author_url": "https://news.ycombinator.com/user?id=martinpw",
+     "date": "2026-12-23T19:46:39Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wish there was a way to sort comments by upvotes. Sometimes highly rated comments are posted in response to lower rated original posts, so end up down near the bottom where they are less likely to be seen. I understand that upvotes is…",
+     "url": "https://news.ycombinator.com/item?id=51027950"
+    }
+   ],
+   "score": 1.95,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, missing this useful feature."
+  },
+  {
+   "id": "0f6d44ef",
+   "last_seen": "2026-12-23T14:22:07Z",
+   "mentions": 1,
+   "name": "Self-hosted Hermes CLI usage",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "frantathefranta",
+     "author_url": "https://news.ycombinator.com/user?id=frantathefranta",
+     "date": "2026-12-23T14:22:07Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wonder how common this is, I also use Pi for CLI and Hermes for GUI. I wish there was a way to use my self-hosted Hermes for CLI but it's still lacking and also it feels like its TUI portion is bloated like oh-my-pi et al.",
+     "url": "https://news.ycombinator.com/item?id=51023425"
+    }
+   ],
+   "score": 1.929,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to run Hermes on their own servers via CLI, but current solutions lack clear documentation and stable CLI support."
   },
   {
    "id": "1eb59474",
@@ -78,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.942,
+   "score": 1.849,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lock out third‑party agents or require complex workarounds."
+   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
   },
   {
    "id": "4ddeec71",
@@ -103,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.649,
+   "score": 1.57,
    "sources": [
     "hn"
    ],
-   "summary": "Volunteers need a dedicated Kanban board that tracks tasks, model versions, and community collaboration for open model initiatives, but existing generic tools lack these specialized features."
+   "summary": "Users want a simple, collaborative Kanban board to coordinate volunteer work on open model projects, but existing tools are either too generic, lack open-source integration, or require paid plans."
   },
   {
    "id": "0d061fbf",
@@ -128,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.621,
+   "score": 1.543,
    "sources": [
     "hn"
    ],
@@ -138,7 +188,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Metric for model intelligence per second",
+   "name": "Robust model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -153,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.605,
+   "score": 1.527,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify a model’s intelligence relative to its processing speed, but existing metrics either focus on accuracy or speed alone and fail to combine both dimensions."
+   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
   },
   {
    "id": "eca0487d",
@@ -178,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.594,
+   "score": 1.517,
    "sources": [
     "hn"
    ],
@@ -188,7 +238,7 @@
    "id": "16dbfa15",
    "last_seen": "2026-12-10T10:00:26Z",
    "mentions": 1,
-   "name": "CMS lacking git workflow for non-engineers",
+   "name": "CMS lacking git workflow for non‑engineers",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -203,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.583,
+   "score": 1.506,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a content management system that supports a git‑based workflow but is simple enough for non‑engineers; existing solutions either require technical knowledge or omit git integration, leaving teams unable to version control content efficiently."
   },
   {
    "id": "ec07b551",
@@ -228,7 +278,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.492,
+   "score": 1.42,
    "sources": [
     "hn"
    ],
@@ -253,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.43,
+   "score": 1.361,
    "sources": [
     "hn"
    ],
@@ -278,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.417,
+   "score": 1.349,
    "sources": [
     "hn"
    ],
@@ -303,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.264,
+   "score": 1.203,
    "sources": [
     "hn"
    ],
@@ -328,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.244,
+   "score": 1.184,
    "sources": [
     "hn"
    ],
@@ -353,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.194,
+   "score": 1.137,
    "sources": [
     "hn"
    ],
@@ -378,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.144,
+   "score": 1.089,
    "sources": [
     "hn"
    ],
@@ -403,7 +453,7 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.101,
+   "score": 1.048,
    "sources": [
     "hn"
    ],
@@ -428,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50843230"
     }
    ],
-   "score": 1.076,
+   "score": 1.024,
    "sources": [
     "hn"
    ],
@@ -438,7 +488,7 @@
    "id": "6f4cf85a",
    "last_seen": "2026-12-02T13:03:45Z",
    "mentions": 1,
-   "name": "Lack of authoritative AI software factory textbook",
+   "name": "Need authoritative textbook on AI-driven software factories",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -453,69 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50728533"
     }
    ],
-   "score": 1.072,
+   "score": 1.02,
    "sources": [
     "hn"
    ],
-   "summary": "Developers and researchers need a comprehensive, up‑to‑date guide to AI‑driven software factories, but existing resources are fragmented, outdated, or overly theoretical."
-  },
-  {
-   "id": "5fac0aef",
-   "last_seen": "2026-12-07T18:18:42Z",
-   "mentions": 1,
-   "name": "Curated list of Rust JSON parsers",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "iaaan",
-     "author_url": "https://news.ycombinator.com/user?id=iaaan",
-     "date": "2026-12-07T18:18:42Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…the canonical thing to use for a given task. Every language has this problem. I wish there was at least a nice listing of adjacent or competing solutions for a given problem. When I search Kagi (or Google) for \"rust json parser\", the first…",
-     "url": "https://news.ycombinator.com/item?id=50798474"
-    }
-   ],
-   "score": 0.925,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a comprehensive, comparative list of Rust JSON parsers and alternatives, as existing resources are fragmented and lack clear guidance."
-  },
-  {
-   "id": "cea8c6ee",
-   "last_seen": "2026-12-21T01:26:53Z",
-   "mentions": 1,
-   "name": "Extended drawing time",
-   "pain": 1.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "tinapleez",
-     "author_url": "https://news.ycombinator.com/user?id=tinapleez",
-     "date": "2026-12-21T01:26:53Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "Really cute. I wish there was more time allowed to finish my drawing.",
-     "url": "https://news.ycombinator.com/item?id=50984014"
-    }
-   ],
-   "score": 0.894,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need quicker rendering of drawings, but existing software takes too long, causing delays."
+   "summary": "People want a comprehensive, up-to-date guide covering AI-driven software factories, but existing resources are fragmented, outdated, or lack depth."
   }
  ],
  "stats": {
-  "needs_found": 138,
-  "needs_in_window": 40,
-  "posts_classified": 285,
-  "problems_in_window": 39
+  "needs_found": 142,
+  "needs_in_window": 41,
+  "posts_classified": 291,
+  "problems_in_window": 40
  },
- "updated_at": "2026-12-23T08:00:00Z",
+ "updated_at": "2026-12-24T08:00:00Z",
  "window_days": 30
 }

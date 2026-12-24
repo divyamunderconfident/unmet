@@ -1792,5 +1792,57 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=50984014"
+ },
+ {
+  "author": "frantathefranta",
+  "author_url": "https://news.ycombinator.com/user?id=frantathefranta",
+  "created_at": 1798035727,
+  "id": "hn:51023425",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Use self-hosted Hermes via CLI",
+  "quote": "I wonder how common this is, I also use Pi for CLI and Hermes for GUI. I wish there was a way to use my self-hosted Hermes for CLI but it's still lacking and also it feels like its TUI portion is bloated like oh-my-pi et al.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51023425"
+ },
+ {
+  "author": "EdSchouten",
+  "author_url": "https://news.ycombinator.com/user?id=EdSchouten",
+  "created_at": 1798036225,
+  "id": "hn:51023562",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Dark mode for Hacker News",
+  "quote": "I wish there was dark mode.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51023562"
+ },
+ {
+  "author": "martinpw",
+  "author_url": "https://news.ycombinator.com/user?id=martinpw",
+  "created_at": 1798055199,
+  "id": "hn:51027950",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Sort comments by upvotes",
+  "quote": "I wish there was a way to sort comments by upvotes. Sometimes highly rated comments are posted in response to lower rated original posts, so end up down near the bottom where they are less likely to be seen. I understand that upvotes is…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51027950"
+ },
+ {
+  "author": "bufbupa",
+  "author_url": "https://news.ycombinator.com/user?id=bufbupa",
+  "created_at": 1798062400,
+  "id": "hn:51029324",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Weight sentiment by account age or karma",
+  "quote": "I wish there was an option to weight by hn account age or karma. In today's day and age im suspicious of paid campaigns to sway public opinion",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51029324"
  }
 ]
