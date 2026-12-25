@@ -1844,5 +1844,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=51029324"
+ },
+ {
+  "author": "this_was_posted",
+  "author_url": "https://news.ycombinator.com/user?id=this_was_posted",
+  "created_at": 1798120588,
+  "id": "hn:51037715",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing VRAM usage metric for models",
+  "quote": "Why is there no mention of (V)RAM usage? To me download size seems like one of the least interesting metrics when evaluating models.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51037715"
+ },
+ {
+  "author": "km3r",
+  "author_url": "https://news.ycombinator.com/user?id=km3r",
+  "created_at": 1798174671,
+  "id": "hn:51046276",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Open models with security controls",
+  "quote": "…ability to prove you won't use it for bad things. Like, don't get me wrong, I wish there was a way for these models to be more open, but the security risks are real. Bioweapon risks are real.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51046276"
  }
 ]

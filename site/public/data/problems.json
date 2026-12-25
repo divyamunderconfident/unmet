@@ -28,11 +28,11 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 3.326,
+   "score": 3.166,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a clear, actionable metric to assess how effectively they use subscription services, but current tools lack granular data and actionable insights."
+   "summary": "Users need a precise metric to gauge how effectively they use subscription services, but current tools lack granularity and actionable insights."
   },
   {
    "id": "7ff44dde",
@@ -53,11 +53,61 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.821,
+   "score": 2.685,
    "sources": [
     "hn"
    ],
    "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+  },
+  {
+   "id": "01454978",
+   "last_seen": "2026-12-25T04:57:51Z",
+   "mentions": 1,
+   "name": "Open models lacking robust security controls",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "km3r",
+     "author_url": "https://news.ycombinator.com/user?id=km3r",
+     "date": "2026-12-25T04:57:51Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…ability to prove you won't use it for bad things. Like, don't get me wrong, I wish there was a way for these models to be more open, but the security risks are real. Bioweapon risks are real.",
+     "url": "https://news.ycombinator.com/item?id=51046276"
+    }
+   ],
+   "score": 1.988,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want freely available AI models that include built‑in safeguards against misuse, but existing open models either have weak or no security features, forcing reliance on costly proprietary solutions."
+  },
+  {
+   "id": "430ebe81",
+   "last_seen": "2026-12-24T13:56:28Z",
+   "mentions": 1,
+   "name": "No VRAM usage metric for models",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "this_was_posted",
+     "author_url": "https://news.ycombinator.com/user?id=this_was_posted",
+     "date": "2026-12-24T13:56:28Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Why is there no mention of (V)RAM usage? To me download size seems like one of the least interesting metrics when evaluating models.",
+     "url": "https://news.ycombinator.com/item?id=51037715"
+    }
+   ],
+   "score": 1.927,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need to monitor VRAM consumption per model, but existing tools lack a dedicated metric, making it hard to optimize GPU usage."
   },
   {
    "id": "a256daef",
@@ -78,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.95,
+   "score": 1.856,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, missing this useful feature."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most relevant comments hidden."
   },
   {
    "id": "0f6d44ef",
@@ -103,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.929,
+   "score": 1.835,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via CLI, but current solutions lack clear documentation and stable CLI support."
+   "summary": "Users want to run Hermes on their own servers via a command-line interface, but existing solutions lack clear instructions or support for self-hosting, making deployment difficult."
   },
   {
    "id": "1eb59474",
@@ -128,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.849,
+   "score": 1.759,
    "sources": [
     "hn"
    ],
@@ -138,7 +188,7 @@
    "id": "4ddeec71",
    "last_seen": "2026-12-19T10:30:34Z",
    "mentions": 1,
-   "name": "Volunteer Kanban for open model projects",
+   "name": "Volunteer Kanban board for open models",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -153,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.57,
+   "score": 1.494,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a simple, collaborative Kanban board to coordinate volunteer work on open model projects, but existing tools are either too generic, lack open-source integration, or require paid plans."
+   "summary": "Users need a collaborative board to track and coordinate volunteer tasks for open model projects, but current tools lack integration with open model workflows and volunteer management features."
   },
   {
    "id": "0d061fbf",
@@ -178,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.543,
+   "score": 1.469,
    "sources": [
     "hn"
    ],
@@ -188,7 +238,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Robust model intelligence per second",
+   "name": "Metric for model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -203,17 +253,17 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.527,
+   "score": 1.453,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
+   "summary": "Users need a reliable way to quantify a model's intelligence output over time, but existing benchmarks focus on accuracy or speed alone and don't combine them into a single robust metric."
   },
   {
    "id": "eca0487d",
    "last_seen": "2026-12-18T18:09:25Z",
    "mentions": 1,
-   "name": "Maps app lacking Android Auto compatibility",
+   "name": "Maps app lacking Android Auto support",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -228,17 +278,17 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.517,
+   "score": 1.444,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate properly or provide subpar performance."
+   "summary": "Users need a navigation app that fully integrates with Android Auto, but existing options either don't support the platform or offer limited functionality."
   },
   {
    "id": "16dbfa15",
    "last_seen": "2026-12-10T10:00:26Z",
    "mentions": 1,
-   "name": "CMS lacking git workflow for non‑engineers",
+   "name": "CMS lacking git workflow for non-engineers",
    "pain": 2.0,
    "pay_signal": true,
    "people": 1,
@@ -253,11 +303,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.506,
+   "score": 1.433,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a content management system that supports a git‑based workflow but is simple enough for non‑engineers; existing solutions either require technical knowledge or omit git integration, leaving teams unable to version control content efficiently."
+   "summary": "Non-engineers need a CMS that supports a git-based workflow, but existing solutions either require technical knowledge or omit version control features, leaving them unable to manage content efficiently."
   },
   {
    "id": "ec07b551",
@@ -278,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.42,
+   "score": 1.352,
    "sources": [
     "hn"
    ],
@@ -303,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.361,
+   "score": 1.295,
    "sources": [
     "hn"
    ],
@@ -328,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.349,
+   "score": 1.284,
    "sources": [
     "hn"
    ],
@@ -353,11 +403,11 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.203,
+   "score": 1.145,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage on every prompt or require manual, error‑prone configuration, leaving no easy way to selectively enable or disable LLMs for specific tasks."
   },
   {
    "id": "48e98c5b",
@@ -378,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.184,
+   "score": 1.127,
    "sources": [
     "hn"
    ],
@@ -403,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.137,
+   "score": 1.082,
    "sources": [
     "hn"
    ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague and insufficient."
+   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
   },
   {
    "id": "a01e7603",
@@ -428,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50861487"
     }
    ],
-   "score": 1.089,
+   "score": 1.036,
    "sources": [
     "hn"
    ],
@@ -453,69 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50849456"
     }
    ],
-   "score": 1.048,
+   "score": 0.997,
    "sources": [
     "hn"
    ],
    "summary": "Users want a simple, fast email client that fits GNOME’s look and feel, but existing options are either too feature‑heavy, resource‑intensive, or poorly integrated."
-  },
-  {
-   "id": "64c3a590",
-   "last_seen": "2026-12-10T19:43:46Z",
-   "mentions": 1,
-   "name": "Pet owners lack access to deidentified vet data",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "romanows",
-     "author_url": "https://news.ycombinator.com/user?id=romanows",
-     "date": "2026-12-10T19:43:46Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…test that you're proposing will change our default course of action? 50%? 1%?\" I wish there was some way to get vet data, deidentify it wrt the owners, and release it to the commons so pet owners could make better decisions.",
-     "url": "https://news.ycombinator.com/item?id=50843230"
-    }
-   ],
-   "score": 1.024,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Pet owners want to view their pet’s medical history, but current veterinary systems restrict access and do not provide deidentified data sharing options."
-  },
-  {
-   "id": "6f4cf85a",
-   "last_seen": "2026-12-02T13:03:45Z",
-   "mentions": 1,
-   "name": "Need authoritative textbook on AI-driven software factories",
-   "pain": 2.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "budman1",
-     "author_url": "https://news.ycombinator.com/user?id=budman1",
-     "date": "2026-12-02T13:03:45Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "old guy speaking up here. i wish there was a text book on all this. that could be bought for about $100, and would be authoritative. why? i read hacker news. all code is written by AI. with 100's of agents working over night on a $10/year…",
-     "url": "https://news.ycombinator.com/item?id=50728533"
-    }
-   ],
-   "score": 1.02,
-   "sources": [
-    "hn"
-   ],
-   "summary": "People want a comprehensive, up-to-date guide covering AI-driven software factories, but existing resources are fragmented, outdated, or lack depth."
   }
  ],
  "stats": {
-  "needs_found": 142,
-  "needs_in_window": 41,
-  "posts_classified": 291,
-  "problems_in_window": 40
+  "needs_found": 144,
+  "needs_in_window": 42,
+  "posts_classified": 293,
+  "problems_in_window": 41
  },
- "updated_at": "2026-12-24T08:00:00Z",
+ "updated_at": "2026-12-25T08:00:00Z",
  "window_days": 30
 }

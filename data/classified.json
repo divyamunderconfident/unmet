@@ -1679,6 +1679,18 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:51037715": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Missing VRAM usage metric for models"
+ },
+ "hn:51046276": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Open models with security controls"
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
