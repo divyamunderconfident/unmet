@@ -1870,5 +1870,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=51046276"
+ },
+ {
+  "author": "silon42",
+  "author_url": "https://news.ycombinator.com/user?id=silon42",
+  "created_at": 1798221658,
+  "id": "hn:51052041",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Explicit data hash check option for curl",
+  "quote": "I wish there was an explicit data hash check option to prevent any output from the curl command on case of mismatch.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51052041"
  }
 ]

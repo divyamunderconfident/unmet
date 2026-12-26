@@ -1691,6 +1691,18 @@
   "pay_signal": false,
   "problem": "Open models with security controls"
  },
+ "hn:51052041": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Explicit data hash check option for curl"
+ },
+ "hn:51057959": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
