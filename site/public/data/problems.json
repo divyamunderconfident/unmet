@@ -28,7 +28,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 3.013,
+   "score": 2.867,
    "sources": [
     "hn"
    ],
@@ -53,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.555,
+   "score": 2.432,
    "sources": [
     "hn"
    ],
@@ -63,7 +63,7 @@
    "id": "32db5181",
    "last_seen": "2026-12-25T18:00:58Z",
    "mentions": 1,
-   "name": "Missing explicit data hash verification in curl",
+   "name": "Explicit data hash check option for curl",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -78,11 +78,11 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.943,
+   "score": 1.849,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to verify downloaded content against a known hash directly in curl, but current options require separate tools or manual checks, leaving a gap in secure transfer validation."
+   "summary": "Users want a built‑in way to verify downloaded files against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
   },
   {
    "id": "01454978",
@@ -103,7 +103,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.892,
+   "score": 1.8,
    "sources": [
     "hn"
    ],
@@ -128,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.834,
+   "score": 1.745,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to know how much VRAM a model consumes, but existing tools lack a clear metric for this."
+   "summary": "Users need to monitor VRAM consumption per model, but existing tools lack a dedicated metric, making it hard to optimize GPU usage."
   },
   {
    "id": "a256daef",
@@ -153,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.766,
+   "score": 1.681,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, missing this useful feature."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving high-quality comments hidden."
   },
   {
    "id": "0f6d44ef",
@@ -178,11 +178,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.747,
+   "score": 1.662,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via a command-line interface, but existing solutions lack clear instructions or support for self-hosting, leading to confusion and deployment failures."
+   "summary": "Users want to run Hermes locally from the command line, but existing solutions only provide a web interface or require complex Docker setups, leaving no straightforward CLI method."
   },
   {
    "id": "1eb59474",
@@ -203,17 +203,42 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.674,
+   "score": 1.593,
    "sources": [
     "hn"
    ],
    "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
   },
   {
+   "id": "3b58a7ab",
+   "last_seen": "2026-12-26T14:33:08Z",
+   "mentions": 1,
+   "name": "Missing Android 3D PDF reader",
+   "pain": 1.0,
+   "pay_signal": true,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "Alien1Being",
+     "author_url": "https://news.ycombinator.com/user?id=Alien1Being",
+     "date": "2026-12-26T14:33:08Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Brilliant ! I would pay for an Android version. I currently use Moonreader",
+     "url": "https://news.ycombinator.com/item?id=51061454"
+    }
+   ],
+   "score": 1.447,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either lack full functionality, are unavailable, or provide a poor user experience."
+  },
+  {
    "id": "4ddeec71",
    "last_seen": "2026-12-19T10:30:34Z",
    "mentions": 1,
-   "name": "Volunteer Kanban board for open models",
+   "name": "Volunteer Kanban for open model projects",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -228,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.422,
+   "score": 1.353,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a collaborative board to track and coordinate volunteer tasks for open model projects, but current tools lack open‑model integration, volunteer‑specific workflows, and community‑friendly features."
+   "summary": "Volunteers need a dedicated Kanban board to coordinate tasks on open model initiatives, but existing generic tools lack domain‑specific features, integration with open‑source workflows, and support for the unique collaboration patterns of open model communities."
   },
   {
    "id": "0d061fbf",
@@ -253,7 +278,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.398,
+   "score": 1.33,
    "sources": [
     "hn"
    ],
@@ -263,7 +288,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Metric for model intelligence per second",
+   "name": "Intelligence per second metric",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -278,11 +303,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.383,
+   "score": 1.316,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to evaluate a model’s intelligence relative to its processing speed, but existing benchmarks focus on either accuracy or latency alone and fail to combine both dimensions."
+   "summary": "Users need a reliable way to quantify model intelligence over time, but existing benchmarks focus on accuracy or speed alone and don’t combine both."
   },
   {
    "id": "eca0487d",
@@ -303,11 +328,11 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.374,
+   "score": 1.308,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate properly or provide subpar performance."
+   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate smoothly or provide incomplete features."
   },
   {
    "id": "16dbfa15",
@@ -328,11 +353,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.364,
+   "score": 1.298,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
+   "summary": "Non-engineers need a CMS that supports a git-based workflow, but existing solutions either require technical knowledge or omit version control features, leaving them unable to manage content efficiently."
   },
   {
    "id": "ec07b551",
@@ -353,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.286,
+   "score": 1.224,
    "sources": [
     "hn"
    ],
@@ -378,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.232,
+   "score": 1.173,
    "sources": [
     "hn"
    ],
@@ -403,11 +428,11 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.222,
+   "score": 1.163,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a reliable, legally recognized method to prove they independently created software, but existing timestamps, version control logs, and code repositories lack the formal evidence required for intellectual property disputes."
+   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
   },
   {
    "id": "217077f4",
@@ -428,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.09,
+   "score": 1.037,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage on every prompt or require manual, error‑prone configuration, leaving no easy way to selectively enable or disable LLMs for specific tasks."
+   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
   },
   {
    "id": "48e98c5b",
@@ -453,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.072,
+   "score": 1.02,
    "sources": [
     "hn"
    ],
@@ -478,44 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50870197"
     }
    ],
-   "score": 1.029,
+   "score": 0.98,
    "sources": [
     "hn"
    ],
    "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
-  },
-  {
-   "id": "a01e7603",
-   "last_seen": "2026-12-12T01:07:50Z",
-   "mentions": 1,
-   "name": "Limited Asciidoc tooling",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "conception",
-     "author_url": "https://news.ycombinator.com/user?id=conception",
-     "date": "2026-12-12T01:07:50Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "Asciidoc is so good, I wish there was more tooling for it. It's my markdown alternative when I need the layout to do anything useful at all.",
-     "url": "https://news.ycombinator.com/item?id=50861487"
-    }
-   ],
-   "score": 0.986,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need richer, more integrated tools for Asciidoc, but existing solutions lack advanced features, seamless IDE support, and robust conversion workflows."
   }
  ],
  "stats": {
-  "needs_found": 145,
-  "needs_in_window": 43,
-  "posts_classified": 295,
-  "problems_in_window": 42
+  "needs_found": 146,
+  "needs_in_window": 42,
+  "posts_classified": 304,
+  "problems_in_window": 41
  },
- "updated_at": "2026-12-26T08:00:00Z",
+ "updated_at": "2026-12-27T08:00:00Z",
  "window_days": 30
 }
