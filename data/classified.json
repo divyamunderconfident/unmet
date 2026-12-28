@@ -1757,6 +1757,36 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:51074313": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51077441": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Tool to write software for Spectrum Next"
+ },
+ "hn:51081128": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51081435": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51081447": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

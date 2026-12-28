@@ -28,7 +28,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.867,
+   "score": 2.723,
    "sources": [
     "hn"
    ],
@@ -53,11 +53,36 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.432,
+   "score": 2.31,
    "sources": [
     "hn"
    ],
-   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors often delays payouts, leaving creators unable to cover expenses."
+  },
+  {
+   "id": "0b202f7c",
+   "last_seen": "2026-12-27T19:46:44Z",
+   "mentions": 1,
+   "name": "Tool for Spectrum Next development",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "orionblastar",
+     "author_url": "https://news.ycombinator.com/user?id=orionblastar",
+     "date": "2026-12-27T19:46:44Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…Commodore 64 and other 8-Bit machines. My friend has a Spectrum Next and was looking for a way to write software for it.",
+     "url": "https://news.ycombinator.com/item?id=51077441"
+    }
+   ],
+   "score": 1.946,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Developers need a dedicated IDE or compiler for Spectrum Next, but existing tools either lack platform support or are too generic, leaving them unable to efficiently write and debug software for the console."
   },
   {
    "id": "32db5181",
@@ -78,7 +103,7 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.849,
+   "score": 1.756,
    "sources": [
     "hn"
    ],
@@ -103,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.8,
+   "score": 1.71,
    "sources": [
     "hn"
    ],
@@ -128,7 +153,7 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.745,
+   "score": 1.657,
    "sources": [
     "hn"
    ],
@@ -153,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.681,
+   "score": 1.597,
    "sources": [
     "hn"
    ],
@@ -178,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.662,
+   "score": 1.579,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes locally from the command line, but existing solutions only provide a web interface or require complex Docker setups, leaving no straightforward CLI method."
+   "summary": "Users want to run Hermes on their own servers via CLI, but current solutions lack clear documentation and stable CLI support."
   },
   {
    "id": "1eb59474",
@@ -203,17 +228,17 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.593,
+   "score": 1.513,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
+   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lock out third‑party agents or require complex workarounds."
   },
   {
    "id": "3b58a7ab",
    "last_seen": "2026-12-26T14:33:08Z",
    "mentions": 1,
-   "name": "Missing Android 3D PDF reader",
+   "name": "Android 3D PDF reader lacking",
    "pain": 1.0,
    "pay_signal": true,
    "people": 1,
@@ -228,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.447,
+   "score": 1.374,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either lack full functionality, are unavailable, or provide a poor user experience."
+   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either lack full 3D support, are buggy, or are too costly."
   },
   {
    "id": "4ddeec71",
@@ -253,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.353,
+   "score": 1.285,
    "sources": [
     "hn"
    ],
-   "summary": "Volunteers need a dedicated Kanban board to coordinate tasks on open model initiatives, but existing generic tools lack domain‑specific features, integration with open‑source workflows, and support for the unique collaboration patterns of open model communities."
+   "summary": "Volunteers need a dedicated Kanban board that tracks tasks, model versions, and community collaboration for open model initiatives, but existing generic tools lack these specialized features."
   },
   {
    "id": "0d061fbf",
@@ -278,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.33,
+   "score": 1.263,
    "sources": [
     "hn"
    ],
@@ -288,7 +313,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Intelligence per second metric",
+   "name": "Robust model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -303,11 +328,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.316,
+   "score": 1.25,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify model intelligence over time, but existing benchmarks focus on accuracy or speed alone and don’t combine both."
+   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
   },
   {
    "id": "eca0487d",
@@ -328,11 +353,11 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.308,
+   "score": 1.242,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate smoothly or provide incomplete features."
+   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate properly or provide subpar performance."
   },
   {
    "id": "16dbfa15",
@@ -353,11 +378,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.298,
+   "score": 1.233,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports a git-based workflow, but existing solutions either require technical knowledge or omit version control features, leaving them unable to manage content efficiently."
+   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
   },
   {
    "id": "ec07b551",
@@ -378,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.224,
+   "score": 1.163,
    "sources": [
     "hn"
    ],
@@ -403,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.173,
+   "score": 1.114,
    "sources": [
     "hn"
    ],
@@ -428,7 +453,7 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.163,
+   "score": 1.104,
    "sources": [
     "hn"
    ],
@@ -453,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50883950"
     }
    ],
-   "score": 1.037,
+   "score": 0.985,
    "sources": [
     "hn"
    ],
@@ -478,44 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50879068"
     }
    ],
-   "score": 1.02,
+   "score": 0.969,
    "sources": [
     "hn"
    ],
    "summary": "Users need a clear, unambiguous way to display local time separately from UTC, but existing formats either default to UTC or mix time zones, causing confusion and misinterpretation."
-  },
-  {
-   "id": "0b16b645",
-   "last_seen": "2026-12-12T22:03:02Z",
-   "mentions": 1,
-   "name": "Missing interview process details reduce paid conversion",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "codemind",
-     "author_url": "https://news.ycombinator.com/user?id=codemind",
-     "date": "2026-12-12T22:03:02Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…rate is low. In paid membership, user can get ATS score and tailor resume. I'm looking for a way to improve paid conversion rate. For it, going to add show detail information about interview/onboarding process.",
-     "url": "https://news.ycombinator.com/item?id=50870197"
-    }
-   ],
-   "score": 0.98,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want in‑depth interview process information to improve paid conversion, but existing resources are vague, incomplete, and fail to provide actionable guidance."
   }
  ],
  "stats": {
-  "needs_found": 146,
+  "needs_found": 147,
   "needs_in_window": 42,
-  "posts_classified": 304,
+  "posts_classified": 309,
   "problems_in_window": 41
  },
- "updated_at": "2026-12-27T08:00:00Z",
+ "updated_at": "2026-12-28T09:00:00Z",
  "window_days": 30
 }
