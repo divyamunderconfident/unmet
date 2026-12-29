@@ -1,6 +1,31 @@
 {
  "problems": [
   {
+   "id": "d438d02c",
+   "last_seen": "2026-12-29T05:30:46Z",
+   "mentions": 1,
+   "name": "Fast calendar entry via personal agent",
+   "pain": 2.0,
+   "pay_signal": true,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "viraptor",
+     "author_url": "https://news.ycombinator.com/user?id=viraptor",
+     "date": "2026-12-29T05:30:46Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "…app, type/speak the details, check they're correct. There are many people who would pay for the ability to just tap a pin and say \"put that in the calendar\". (Just in case, again - with today's AI tech I don't want this to exist)",
+     "url": "https://news.ycombinator.com/item?id=51099374"
+    }
+   ],
+   "score": 2.978,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to add events to their calendar instantly with minimal input, but existing tools require manual typing or limited voice commands that slow down the process."
+  },
+  {
    "id": "20e22acf",
    "last_seen": "2026-12-20T18:26:48Z",
    "mentions": 2,
@@ -28,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.723,
+   "score": 2.591,
    "sources": [
     "hn"
    ],
@@ -53,11 +78,36 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.31,
+   "score": 2.198,
    "sources": [
     "hn"
    ],
-   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors often delays payouts, leaving creators unable to cover expenses."
+   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+  },
+  {
+   "id": "0d620fd0",
+   "last_seen": "2026-12-28T17:51:15Z",
+   "mentions": 1,
+   "name": "Bot blocking tool for websites",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "flashf0rged",
+     "author_url": "https://news.ycombinator.com/user?id=flashf0rged",
+     "date": "2026-12-28T17:51:15Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "Yeah I don't disagree with that. I wish there was an option where tools like there's weren't needed! Some others in the comments mentioned 402 Payment Required which I think would be great. Although that still doesn't really solve the…",
+     "url": "https://news.ycombinator.com/item?id=51091222"
+    }
+   ],
+   "score": 1.938,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users need a simple, cost‑effective way to stop malicious bots from scraping or abusing their sites, but existing solutions are either too complex, expensive, or fail to keep up with evolving bot tactics."
   },
   {
    "id": "0b202f7c",
@@ -78,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=51077441"
     }
    ],
-   "score": 1.946,
+   "score": 1.852,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a dedicated IDE or compiler for Spectrum Next, but existing tools either lack platform support or are too generic, leaving them unable to efficiently write and debug software for the console."
+   "summary": "Developers need a dedicated IDE or compiler for the Spectrum Next, but existing tools either lack platform support or are too low‑level, making it hard to write, debug, and deploy software efficiently."
   },
   {
    "id": "32db5181",
@@ -103,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.756,
+   "score": 1.671,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a built‑in way to verify downloaded files against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
+   "summary": "Users want a built‑in way to verify downloaded data against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
   },
   {
    "id": "01454978",
@@ -128,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.71,
+   "score": 1.627,
    "sources": [
     "hn"
    ],
@@ -153,7 +203,7 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.657,
+   "score": 1.577,
    "sources": [
     "hn"
    ],
@@ -178,11 +228,11 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.597,
+   "score": 1.519,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving high-quality comments hidden."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, making it hard to locate top content."
   },
   {
    "id": "0f6d44ef",
@@ -203,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.579,
+   "score": 1.503,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via CLI, but current solutions lack clear documentation and stable CLI support."
+   "summary": "Users want to run Hermes on their own servers via CLI, but current tools lack clear documentation and stable CLI support."
   },
   {
    "id": "1eb59474",
@@ -228,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.513,
+   "score": 1.44,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lock out third‑party agents or require complex workarounds."
+   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
   },
   {
    "id": "3b58a7ab",
@@ -253,11 +303,11 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.374,
+   "score": 1.308,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either lack full 3D support, are buggy, or are too costly."
+   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either don't support full 3D rendering, have poor performance, or are unavailable."
   },
   {
    "id": "4ddeec71",
@@ -278,7 +328,7 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.285,
+   "score": 1.223,
    "sources": [
     "hn"
    ],
@@ -303,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.263,
+   "score": 1.202,
    "sources": [
     "hn"
    ],
@@ -328,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.25,
+   "score": 1.19,
    "sources": [
     "hn"
    ],
@@ -353,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.242,
+   "score": 1.182,
    "sources": [
     "hn"
    ],
@@ -378,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.233,
+   "score": 1.173,
    "sources": [
     "hn"
    ],
@@ -403,7 +453,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.163,
+   "score": 1.106,
    "sources": [
     "hn"
    ],
@@ -428,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.114,
+   "score": 1.06,
    "sources": [
     "hn"
    ],
@@ -453,69 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50804277"
     }
    ],
-   "score": 1.104,
+   "score": 1.051,
    "sources": [
     "hn"
    ],
    "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
-  },
-  {
-   "id": "217077f4",
-   "last_seen": "2026-12-14T01:43:11Z",
-   "mentions": 1,
-   "name": "Selective LLM usage for known tasks",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "Forgeties79",
-     "author_url": "https://news.ycombinator.com/user?id=Forgeties79",
-     "date": "2026-12-14T01:43:11Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…is so much learning that happens, as frustrating as it could be at times. I wish there was a way to only use LLMs for things I have already mostly or entirely figured out. That's not as easy of a litmus test as you would think",
-     "url": "https://news.ycombinator.com/item?id=50883950"
-    }
-   ],
-   "score": 0.985,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to apply large language models only to tasks that truly benefit from them, but existing tools either force LLM usage everywhere or require cumbersome manual configuration, leaving many routine tasks unnecessarily handled by expensive or slow models."
-  },
-  {
-   "id": "48e98c5b",
-   "last_seen": "2026-12-13T17:45:38Z",
-   "mentions": 1,
-   "name": "Local time format distinct from UTC",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "harmonicasphere",
-     "author_url": "https://news.ycombinator.com/user?id=harmonicasphere",
-     "date": "2026-12-13T17:45:38Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I wish there was a universally recognized format and semantic for local time that felt distinct from UTC time. It is a little bit annoying to have to re-compute UTC offsets, even if it's unambiguous. It'd be nice if you had several times…",
-     "url": "https://news.ycombinator.com/item?id=50879068"
-    }
-   ],
-   "score": 0.969,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a clear, unambiguous way to display local time separately from UTC, but existing formats either default to UTC or mix time zones, causing confusion and misinterpretation."
   }
  ],
  "stats": {
-  "needs_found": 147,
-  "needs_in_window": 42,
-  "posts_classified": 309,
-  "problems_in_window": 41
+  "needs_found": 150,
+  "needs_in_window": 44,
+  "posts_classified": 312,
+  "problems_in_window": 43
  },
- "updated_at": "2026-12-28T09:00:00Z",
+ "updated_at": "2026-12-29T09:00:00Z",
  "window_days": 30
 }

@@ -1909,5 +1909,44 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=51077441"
+ },
+ {
+  "author": "flashf0rged",
+  "author_url": "https://news.ycombinator.com/user?id=flashf0rged",
+  "created_at": 1798480275,
+  "id": "hn:51091222",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Tool to block bots from websites",
+  "quote": "Yeah I don't disagree with that. I wish there was an option where tools like there's weren't needed! Some others in the comments mentioned 402 Payment Required which I think would be great. Although that still doesn't really solve the…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51091222"
+ },
+ {
+  "author": "Purplestein",
+  "author_url": "https://news.ycombinator.com/user?id=Purplestein",
+  "created_at": 1798489264,
+  "id": "hn:51093580",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Add link to /asknew on HN",
+  "quote": "…is another great one. More interesting questions, less AI slop, more noobs ... Why is there no link to /asknew? New Ask: https://news.ycombinator.com/asknew New Show (or get there from clicking show on the navbar and click the link in the…",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51093580"
+ },
+ {
+  "author": "viraptor",
+  "author_url": "https://news.ycombinator.com/user?id=viraptor",
+  "created_at": 1798522246,
+  "id": "hn:51099374",
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "Personal agent for quick calendar entry",
+  "quote": "…app, type/speak the details, check they're correct. There are many people who would pay for the ability to just tap a pin and say \"put that in the calendar\". (Just in case, again - with today's AI tech I don't want this to exist)",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51099374"
  }
 ]
