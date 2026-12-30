@@ -1948,5 +1948,18 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=51099374"
+ },
+ {
+  "author": "cFreed",
+  "author_url": "https://stackoverflow.com/users/3415269/cfreed",
+  "created_at": 1798580876,
+  "id": "se:stackoverflow:80025208",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Automate BLOB cell download via custom script in phpMyAdmin",
+  "quote": "…, which uses fopen('/some/path/<tableName>-<cellName>.bin', 'r'); I'm looking for a way to automate the process: In PhpMyadmin, click a BLOB cell -> a dialog box offers to \"Open with...\" or \"Save file\" Check \"Open with...\" then choose…",
+  "site": "stackoverflow",
+  "source": "se",
+  "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
  }
 ]

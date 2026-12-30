@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=51099374"
     }
    ],
-   "score": 2.978,
+   "score": 2.84,
    "sources": [
     "hn"
    ],
@@ -53,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.591,
+   "score": 2.471,
    "sources": [
     "hn"
    ],
@@ -78,11 +78,36 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.198,
+   "score": 2.096,
    "sources": [
     "hn"
    ],
    "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+  },
+  {
+   "id": "688da030",
+   "last_seen": "2026-12-29T21:47:56Z",
+   "mentions": 1,
+   "name": "Automate BLOB download via custom script in phpMyAdmin",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "cFreed",
+     "author_url": "https://stackoverflow.com/users/3415269/cfreed",
+     "date": "2026-12-29T21:47:56Z",
+     "site": "stackoverflow",
+     "source": "se",
+     "text": "…, which uses fopen('/some/path/<tableName>-<cellName>.bin', 'r'); I'm looking for a way to automate the process: In PhpMyadmin, click a BLOB cell -> a dialog box offers to \"Open with...\" or \"Save file\" Check \"Open with...\" then choose…",
+     "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
+    }
+   ],
+   "score": 1.958,
+   "sources": [
+    "se"
+   ],
+   "summary": "Users need a way to automatically export BLOB data from phpMyAdmin, but the tool lacks built‑in scripting support for downloading BLOB cells, forcing manual export or custom code."
   },
   {
    "id": "0d620fd0",
@@ -103,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=51091222"
     }
    ],
-   "score": 1.938,
+   "score": 1.849,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a simple, cost‑effective way to stop malicious bots from scraping or abusing their sites, but existing solutions are either too complex, expensive, or fail to keep up with evolving bot tactics."
+   "summary": "Users need a simple, cost‑effective way to stop malicious bots from scraping or abusing their sites, but existing solutions are either too complex, expensive, or generate many false positives."
   },
   {
    "id": "0b202f7c",
@@ -128,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=51077441"
     }
    ],
-   "score": 1.852,
+   "score": 1.766,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a dedicated IDE or compiler for the Spectrum Next, but existing tools either lack platform support or are too low‑level, making it hard to write, debug, and deploy software efficiently."
+   "summary": "Developers need a dedicated IDE or compiler that supports Spectrum Next’s architecture, but existing tools either target older Spectrum models or lack the necessary Next-specific features, leaving them unable to efficiently write and debug software for the platform."
   },
   {
    "id": "32db5181",
@@ -153,11 +178,11 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.671,
+   "score": 1.594,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a built‑in way to verify downloaded data against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
+   "summary": "Users want a built‑in way to verify downloaded files against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
   },
   {
    "id": "01454978",
@@ -178,7 +203,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.627,
+   "score": 1.552,
    "sources": [
     "hn"
    ],
@@ -203,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.577,
+   "score": 1.504,
    "sources": [
     "hn"
    ],
@@ -228,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.519,
+   "score": 1.449,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, making it hard to locate top content."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving high-quality comments buried."
   },
   {
    "id": "0f6d44ef",
@@ -253,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.503,
+   "score": 1.433,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via CLI, but current tools lack clear documentation and stable CLI support."
+   "summary": "Users want to run Hermes on their own servers via a command-line interface, but existing solutions lack clear instructions or support for self-hosting, making deployment difficult."
   },
   {
    "id": "1eb59474",
@@ -278,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.44,
+   "score": 1.373,
    "sources": [
     "hn"
    ],
@@ -288,7 +313,7 @@
    "id": "3b58a7ab",
    "last_seen": "2026-12-26T14:33:08Z",
    "mentions": 1,
-   "name": "Android 3D PDF reader lacking",
+   "name": "Missing Android 3D PDF reader",
    "pain": 1.0,
    "pay_signal": true,
    "people": 1,
@@ -303,11 +328,11 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.308,
+   "score": 1.247,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either don't support full 3D rendering, have poor performance, or are unavailable."
+   "summary": "Users need an Android app to view 3D PDFs, but current options either don’t exist or lack full 3D support, leaving them unable to read such documents on their devices."
   },
   {
    "id": "4ddeec71",
@@ -328,7 +353,7 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.223,
+   "score": 1.166,
    "sources": [
     "hn"
    ],
@@ -353,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.202,
+   "score": 1.146,
    "sources": [
     "hn"
    ],
@@ -378,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.19,
+   "score": 1.135,
    "sources": [
     "hn"
    ],
@@ -403,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.182,
+   "score": 1.127,
    "sources": [
     "hn"
    ],
@@ -428,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.173,
+   "score": 1.119,
    "sources": [
     "hn"
    ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
   },
   {
    "id": "ec07b551",
@@ -453,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.106,
+   "score": 1.055,
    "sources": [
     "hn"
    ],
@@ -478,44 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.06,
+   "score": 1.011,
    "sources": [
     "hn"
    ],
    "summary": "Users want a lightweight BASIC interpreter for pocket‑sized personal computers, but existing options are either too large, unsupported, or unavailable for these devices."
-  },
-  {
-   "id": "cf5d3bb6",
-   "last_seen": "2026-12-08T04:34:03Z",
-   "mentions": 1,
-   "name": "Proof of independent software invention",
-   "pain": 3.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "mcoliver",
-     "author_url": "https://news.ycombinator.com/user?id=mcoliver",
-     "date": "2026-12-08T04:34:03Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I don't know how to articulate this well. I wish there was a way for people to prove that they stumbled across an idea or thing independently and produced something novel. So if you decided you wanted to build a photo editor, and you did…",
-     "url": "https://news.ycombinator.com/item?id=50804277"
-    }
-   ],
-   "score": 1.051,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Developers need a reliable, legally defensible method to prove they independently created software, but existing tools like timestamps, version control logs, or code repositories lack the necessary evidence chain or legal recognition."
   }
  ],
  "stats": {
-  "needs_found": 150,
-  "needs_in_window": 44,
-  "posts_classified": 312,
-  "problems_in_window": 43
+  "needs_found": 151,
+  "needs_in_window": 45,
+  "posts_classified": 314,
+  "problems_in_window": 44
  },
- "updated_at": "2026-12-29T09:00:00Z",
+ "updated_at": "2026-12-30T08:00:00Z",
  "window_days": 30
 }
