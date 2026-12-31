@@ -19,7 +19,7 @@
      "url": "https://news.ycombinator.com/item?id=51099374"
     }
    ],
-   "score": 2.84,
+   "score": 2.703,
    "sources": [
     "hn"
    ],
@@ -53,7 +53,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.471,
+   "score": 2.352,
    "sources": [
     "hn"
    ],
@@ -78,7 +78,7 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 2.096,
+   "score": 1.995,
    "sources": [
     "hn"
    ],
@@ -103,7 +103,7 @@
      "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
     }
    ],
-   "score": 1.958,
+   "score": 1.864,
    "sources": [
     "se"
    ],
@@ -128,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=51091222"
     }
    ],
-   "score": 1.849,
+   "score": 1.759,
    "sources": [
     "hn"
    ],
@@ -153,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=51077441"
     }
    ],
-   "score": 1.766,
+   "score": 1.681,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a dedicated IDE or compiler that supports Spectrum Next’s architecture, but existing tools either target older Spectrum models or lack the necessary Next-specific features, leaving them unable to efficiently write and debug software for the platform."
+   "summary": "Developers need a dedicated IDE or compiler for Spectrum Next, but existing tools either lack platform support or are too low‑level, making software creation cumbersome."
   },
   {
    "id": "32db5181",
@@ -178,7 +178,7 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.594,
+   "score": 1.517,
    "sources": [
     "hn"
    ],
@@ -203,7 +203,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.552,
+   "score": 1.477,
    "sources": [
     "hn"
    ],
@@ -228,7 +228,7 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.504,
+   "score": 1.432,
    "sources": [
     "hn"
    ],
@@ -253,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.449,
+   "score": 1.379,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving high-quality comments buried."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most helpful comments hidden."
   },
   {
    "id": "0f6d44ef",
@@ -278,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.433,
+   "score": 1.364,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via a command-line interface, but existing solutions lack clear instructions or support for self-hosting, making deployment difficult."
+   "summary": "Users want to run Hermes on their own servers via CLI, but current tools lack clear documentation and stable CLI support."
   },
   {
    "id": "1eb59474",
@@ -303,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.373,
+   "score": 1.307,
    "sources": [
     "hn"
    ],
@@ -328,11 +328,11 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.247,
+   "score": 1.187,
    "sources": [
     "hn"
    ],
-   "summary": "Users need an Android app to view 3D PDFs, but current options either don’t exist or lack full 3D support, leaving them unable to read such documents on their devices."
+   "summary": "Users need to view 3‑D PDFs on Android, but no official app exists and existing PDF readers lack 3‑D support, leaving them unable to access interactive documents."
   },
   {
    "id": "4ddeec71",
@@ -353,11 +353,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.166,
+   "score": 1.11,
    "sources": [
     "hn"
    ],
-   "summary": "Volunteers need a dedicated Kanban board that tracks tasks, model versions, and community collaboration for open model initiatives, but existing generic tools lack these specialized features."
+   "summary": "People need a specialized Kanban board to coordinate volunteers on open model initiatives, but existing tools are generic, lack domain‑specific features, and don’t support open model workflows."
   },
   {
    "id": "0d061fbf",
@@ -378,7 +378,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.146,
+   "score": 1.091,
    "sources": [
     "hn"
    ],
@@ -403,7 +403,7 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.135,
+   "score": 1.08,
    "sources": [
     "hn"
    ],
@@ -428,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.127,
+   "score": 1.073,
    "sources": [
     "hn"
    ],
@@ -453,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.119,
+   "score": 1.065,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a content management system that supports git-based version control without requiring engineering skills, but existing solutions either demand technical knowledge or omit git integration altogether."
+   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
   },
   {
    "id": "ec07b551",
@@ -478,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50933491"
     }
    ],
-   "score": 1.055,
+   "score": 1.004,
    "sources": [
     "hn"
    ],
@@ -503,7 +503,7 @@
      "url": "https://news.ycombinator.com/item?id=50919195"
     }
    ],
-   "score": 1.011,
+   "score": 0.962,
    "sources": [
     "hn"
    ],
@@ -513,9 +513,9 @@
  "stats": {
   "needs_found": 151,
   "needs_in_window": 45,
-  "posts_classified": 314,
+  "posts_classified": 317,
   "problems_in_window": 44
  },
- "updated_at": "2026-12-30T08:00:00Z",
+ "updated_at": "2026-12-31T08:00:00Z",
  "window_days": 30
 }
