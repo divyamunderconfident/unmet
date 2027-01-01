@@ -1961,5 +1961,31 @@
   "site": "stackoverflow",
   "source": "se",
   "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
+ },
+ {
+  "author": "theanonymousone",
+  "author_url": "https://news.ycombinator.com/user?id=theanonymousone",
+  "created_at": 1798736745,
+  "id": "hn:51135524",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Minimal distro with Niri as WM/DE",
+  "quote": "I wish there was a minimal, off-the-shelf distro with Niri as WM/DE. It seems unfortunately there isn't.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51135524"
+ },
+ {
+  "author": "guelo",
+  "author_url": "https://news.ycombinator.com/user?id=guelo",
+  "created_at": 1798748209,
+  "id": "hn:51138261",
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Notification for thread at end of 2027",
+  "quote": "I wish there was a way to notify us of this thread at the end of 2027. On the other hand a stranger on the internet admitting I was right doesn't gain me anything.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51138261"
  }
 ]

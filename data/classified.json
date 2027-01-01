@@ -1829,6 +1829,30 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:51135524": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Minimal distro with Niri as WM/DE"
+ },
+ "hn:51138098": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51138261": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": false,
+  "problem": "Notification for thread at end of 2027"
+ },
+ "hn:51141882": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,

@@ -19,11 +19,11 @@
      "url": "https://news.ycombinator.com/item?id=51099374"
     }
    ],
-   "score": 2.703,
+   "score": 2.567,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to add events to their calendar instantly with minimal input, but existing tools require manual typing or limited voice commands that slow down the process."
+   "summary": "Users want to add events to their calendar instantly through a personal assistant, but existing tools require manual input or lack real‑time integration."
   },
   {
    "id": "20e22acf",
@@ -53,11 +53,61 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.352,
+   "score": 2.234,
    "sources": [
     "hn"
    ],
    "summary": "Users need a clear, actionable metric to assess how effectively they use subscription services, but current tools lack granular data and actionable insights."
+  },
+  {
+   "id": "c40a414c",
+   "last_seen": "2026-12-31T20:16:49Z",
+   "mentions": 1,
+   "name": "Notification for thread at end of 2027",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "guelo",
+     "author_url": "https://news.ycombinator.com/user?id=guelo",
+     "date": "2026-12-31T20:16:49Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wish there was a way to notify us of this thread at the end of 2027. On the other hand a stranger on the internet admitting I was right doesn't gain me anything.",
+     "url": "https://news.ycombinator.com/item?id=51138261"
+    }
+   ],
+   "score": 1.948,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want a notification that a forum thread will expire in 2027, but current forum software lacks a built‑in expiry alert system."
+  },
+  {
+   "id": "6483ac1d",
+   "last_seen": "2026-12-31T17:05:45Z",
+   "mentions": 1,
+   "name": "Minimal distro with Niri as WM/DE",
+   "pain": 2.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "theanonymousone",
+     "author_url": "https://news.ycombinator.com/user?id=theanonymousone",
+     "date": "2026-12-31T17:05:45Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wish there was a minimal, off-the-shelf distro with Niri as WM/DE. It seems unfortunately there isn't.",
+     "url": "https://news.ycombinator.com/item?id=51135524"
+    }
+   ],
+   "score": 1.935,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want a lightweight Linux distribution that ships with Niri pre‑installed as the window manager/desktop environment, but existing distributions either include heavier desktop stacks or require manual, error‑prone setup of Niri."
   },
   {
    "id": "7ff44dde",
@@ -78,11 +128,11 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 1.995,
+   "score": 1.895,
    "sources": [
     "hn"
    ],
-   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
+   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors often delays payouts, leaving creators unable to cover expenses or invest in their projects."
   },
   {
    "id": "688da030",
@@ -103,11 +153,11 @@
      "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
     }
    ],
-   "score": 1.864,
+   "score": 1.77,
    "sources": [
     "se"
    ],
-   "summary": "Users need a way to automatically export BLOB data from phpMyAdmin, but the tool lacks built‑in scripting support for downloading BLOB cells, forcing manual export or custom code."
+   "summary": "Users need a way to automatically export BLOB data from a database using a custom script within phpMyAdmin, but existing export tools either lack scripting support or cannot handle large binary fields efficiently."
   },
   {
    "id": "0d620fd0",
@@ -128,11 +178,11 @@
      "url": "https://news.ycombinator.com/item?id=51091222"
     }
    ],
-   "score": 1.759,
+   "score": 1.671,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a simple, cost‑effective way to stop malicious bots from scraping or abusing their sites, but existing solutions are either too complex, expensive, or generate many false positives."
+   "summary": "Users need an easy, reliable way to stop malicious bots from scraping or abusing their sites, but existing solutions are often expensive, hard to configure, or generate many false positives."
   },
   {
    "id": "0b202f7c",
@@ -153,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=51077441"
     }
    ],
-   "score": 1.681,
+   "score": 1.597,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a dedicated IDE or compiler for Spectrum Next, but existing tools either lack platform support or are too low‑level, making software creation cumbersome."
+   "summary": "Developers need a dedicated, user‑friendly IDE or compiler for the Spectrum Next, but existing tools either lack platform support, are too low‑level, or provide insufficient debugging and integration features."
   },
   {
    "id": "32db5181",
@@ -178,11 +228,11 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.517,
+   "score": 1.441,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a built‑in way to verify downloaded files against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
+   "summary": "Users want a built‑in way to verify downloaded data against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
   },
   {
    "id": "01454978",
@@ -203,7 +253,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.477,
+   "score": 1.402,
    "sources": [
     "hn"
    ],
@@ -213,7 +263,7 @@
    "id": "430ebe81",
    "last_seen": "2026-12-24T13:56:28Z",
    "mentions": 1,
-   "name": "No VRAM usage metric for models",
+   "name": "Missing VRAM usage metric for models",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -228,11 +278,11 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.432,
+   "score": 1.36,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to monitor VRAM consumption per model, but existing tools lack a dedicated metric, making it hard to optimize GPU usage."
+   "summary": "Users need a clear VRAM usage metric for each model, but existing tools lack this specific measurement."
   },
   {
    "id": "a256daef",
@@ -253,17 +303,17 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.379,
+   "score": 1.31,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most helpful comments hidden."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most relevant comments hidden."
   },
   {
    "id": "0f6d44ef",
    "last_seen": "2026-12-23T14:22:07Z",
    "mentions": 1,
-   "name": "Self-hosted Hermes CLI usage",
+   "name": "Run self-hosted Hermes via CLI",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -278,11 +328,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.364,
+   "score": 1.295,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to run Hermes on their own servers via CLI, but current tools lack clear documentation and stable CLI support."
+   "summary": "Users want to launch and manage a self-hosted Hermes instance directly from the command line, but existing tools only provide a web UI or require complex Docker setups, leaving no straightforward CLI workflow."
   },
   {
    "id": "1eb59474",
@@ -303,17 +353,17 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.307,
+   "score": 1.241,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
+   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lack built-in agent support or are proprietary, limiting customization and privacy."
   },
   {
    "id": "3b58a7ab",
    "last_seen": "2026-12-26T14:33:08Z",
    "mentions": 1,
-   "name": "Missing Android 3D PDF reader",
+   "name": "Android 3D PDF reader lacking",
    "pain": 1.0,
    "pay_signal": true,
    "people": 1,
@@ -328,17 +378,17 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.187,
+   "score": 1.127,
    "sources": [
     "hn"
    ],
-   "summary": "Users need to view 3‑D PDFs on Android, but no official app exists and existing PDF readers lack 3‑D support, leaving them unable to access interactive documents."
+   "summary": "Users need a reliable Android app to view interactive 3D PDFs, but current options either don't support 3D models, crash, or have poor performance."
   },
   {
    "id": "4ddeec71",
    "last_seen": "2026-12-19T10:30:34Z",
    "mentions": 1,
-   "name": "Volunteer Kanban for open model projects",
+   "name": "Volunteer Kanban board for open models",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -353,11 +403,11 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.11,
+   "score": 1.054,
    "sources": [
     "hn"
    ],
-   "summary": "People need a specialized Kanban board to coordinate volunteers on open model initiatives, but existing tools are generic, lack domain‑specific features, and don’t support open model workflows."
+   "summary": "Users need a collaborative board to track and coordinate volunteer tasks for open model projects, but current tools lack integration with open model workflows and volunteer management features."
   },
   {
    "id": "0d061fbf",
@@ -378,7 +428,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.091,
+   "score": 1.036,
    "sources": [
     "hn"
    ],
@@ -388,7 +438,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Robust model intelligence per second",
+   "name": "Metric for model intelligence per second",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -403,11 +453,11 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.08,
+   "score": 1.026,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed separately and don’t combine them into a single, robust metric."
+   "summary": "Users need a reliable way to evaluate a model’s intelligence relative to its processing speed, but existing benchmarks focus on either accuracy or latency alone and fail to combine both dimensions."
   },
   {
    "id": "eca0487d",
@@ -428,11 +478,11 @@
      "url": "https://news.ycombinator.com/item?id=50955057"
     }
    ],
-   "score": 1.073,
+   "score": 1.019,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate properly or provide subpar performance."
+   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate smoothly or provide incomplete features."
   },
   {
    "id": "16dbfa15",
@@ -453,69 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50835940"
     }
    ],
-   "score": 1.065,
+   "score": 1.012,
    "sources": [
     "hn"
    ],
    "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
-  },
-  {
-   "id": "ec07b551",
-   "last_seen": "2026-12-17T10:03:19Z",
-   "mentions": 1,
-   "name": "Missing block feature and push notifications",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "peterburkimsher",
-     "author_url": "https://news.ycombinator.com/user?id=peterburkimsher",
-     "date": "2026-12-17T10:03:19Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…or Push Notifications so we can have an app on the Play Store). But if you're looking for a way to make friends on the Internet and then meet them in real life for activities that are not hooking up, I'd recommend giving it a look.",
-     "url": "https://news.ycombinator.com/item?id=50933491"
-    }
-   ],
-   "score": 1.004,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want to block unwanted contacts and receive timely push alerts, but the current app lacks both functionalities."
-  },
-  {
-   "id": "bea94ef1",
-   "last_seen": "2026-12-16T13:17:47Z",
-   "mentions": 1,
-   "name": "No BASIC interpreter on pocket PCs",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "tosapple",
-     "author_url": "https://news.ycombinator.com/user?id=tosapple",
-     "date": "2026-12-16T13:17:47Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "…evolving over the phone landscape, these are pocket sized personal computers why is there no BASIC interpreter?",
-     "url": "https://news.ycombinator.com/item?id=50919195"
-    }
-   ],
-   "score": 0.962,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users want a lightweight BASIC interpreter for pocket‑sized personal computers, but existing options are either too large, unsupported, or unavailable for these devices."
   }
  ],
  "stats": {
-  "needs_found": 151,
+  "needs_found": 153,
   "needs_in_window": 45,
-  "posts_classified": 317,
+  "posts_classified": 321,
   "problems_in_window": 44
  },
- "updated_at": "2026-12-31T08:00:00Z",
+ "updated_at": "2027-01-01T09:00:00Z",
  "window_days": 30
 }
