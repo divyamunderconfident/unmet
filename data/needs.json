@@ -1987,5 +1987,31 @@
   "site": "Hacker News",
   "source": "hn",
   "url": "https://news.ycombinator.com/item?id=51138261"
+ },
+ {
+  "author": "popupeyecare",
+  "author_url": "https://news.ycombinator.com/user?id=popupeyecare",
+  "created_at": 1798822889,
+  "id": "hn:51148848",
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "Automated cleaning robot to replace human cleaner",
+  "quote": "I would pay 30-45k. Our cleaning person cost $200-300/day, 1-2 times a week. It would pay for itself in 2-3 years.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51148848"
+ },
+ {
+  "author": "itake",
+  "author_url": "https://news.ycombinator.com/user?id=itake",
+  "created_at": 1798867061,
+  "id": "hn:51156578",
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Photo album app tracking view frequency",
+  "quote": "I wish there was a photo album app that paid attention to how often I viewed a photo.",
+  "site": "Hacker News",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51156578"
  }
 ]

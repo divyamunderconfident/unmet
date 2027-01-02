@@ -1,6 +1,31 @@
 {
  "problems": [
   {
+   "id": "b7cbb1eb",
+   "last_seen": "2027-01-01T17:01:29Z",
+   "mentions": 1,
+   "name": "Robot to replace human cleaner",
+   "pain": 2.0,
+   "pay_signal": true,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "popupeyecare",
+     "author_url": "https://news.ycombinator.com/user?id=popupeyecare",
+     "date": "2027-01-01T17:01:29Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I would pay 30-45k. Our cleaning person cost $200-300/day, 1-2 times a week. It would pay for itself in 2-3 years.",
+     "url": "https://news.ycombinator.com/item?id=51148848"
+    }
+   ],
+   "score": 2.909,
+   "sources": [
+    "hn"
+   ],
+   "summary": "People want a fully autonomous cleaning robot that can perform all tasks of a human cleaner, but existing robots lack the versatility, reliability, and affordability needed for real-world cleaning."
+  },
+  {
    "id": "d438d02c",
    "last_seen": "2026-12-29T05:30:46Z",
    "mentions": 1,
@@ -19,11 +44,11 @@
      "url": "https://news.ycombinator.com/item?id=51099374"
     }
    ],
-   "score": 2.567,
+   "score": 2.448,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to add events to their calendar instantly through a personal assistant, but existing tools require manual input or lack real‑time integration."
+   "summary": "Users want to add events to their calendar instantly without typing or navigating menus, but existing tools require manual input or limited voice commands that are slow and error‑prone."
   },
   {
    "id": "20e22acf",
@@ -53,7 +78,7 @@
      "url": "https://news.ycombinator.com/item?id=50975428"
     }
    ],
-   "score": 2.234,
+   "score": 2.13,
    "sources": [
     "hn"
    ],
@@ -78,7 +103,7 @@
      "url": "https://news.ycombinator.com/item?id=51138261"
     }
    ],
-   "score": 1.948,
+   "score": 1.858,
    "sources": [
     "hn"
    ],
@@ -103,7 +128,7 @@
      "url": "https://news.ycombinator.com/item?id=51135524"
     }
    ],
-   "score": 1.935,
+   "score": 1.846,
    "sources": [
     "hn"
    ],
@@ -128,11 +153,11 @@
      "url": "https://news.ycombinator.com/item?id=50897586"
     }
    ],
-   "score": 1.895,
+   "score": 1.807,
    "sources": [
     "hn"
    ],
-   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors often delays payouts, leaving creators unable to cover expenses or invest in their projects."
+   "summary": "Sponsorship recipients need timely payments to manage cash flow, but GitHub Sponsors’ payout schedule is slow and unpredictable, leaving creators waiting too long for their earnings."
   },
   {
    "id": "688da030",
@@ -153,11 +178,11 @@
      "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell"
     }
    ],
-   "score": 1.77,
+   "score": 1.688,
    "sources": [
     "se"
    ],
-   "summary": "Users need a way to automatically export BLOB data from a database using a custom script within phpMyAdmin, but existing export tools either lack scripting support or cannot handle large binary fields efficiently."
+   "summary": "Users need a way to programmatically download BLOB data from phpMyAdmin, but the built‑in export tools either omit BLOBs or require manual export, leaving no straightforward scriptable solution."
   },
   {
    "id": "0d620fd0",
@@ -178,11 +203,11 @@
      "url": "https://news.ycombinator.com/item?id=51091222"
     }
    ],
-   "score": 1.671,
+   "score": 1.593,
    "sources": [
     "hn"
    ],
-   "summary": "Users need an easy, reliable way to stop malicious bots from scraping or abusing their sites, but existing solutions are often expensive, hard to configure, or generate many false positives."
+   "summary": "Users need a simple, cost‑effective way to stop malicious bots from scraping or abusing their sites, but existing solutions are either too complex, expensive, or fail to keep up with evolving bot tactics."
   },
   {
    "id": "0b202f7c",
@@ -203,11 +228,11 @@
      "url": "https://news.ycombinator.com/item?id=51077441"
     }
    ],
-   "score": 1.597,
+   "score": 1.523,
    "sources": [
     "hn"
    ],
-   "summary": "Developers need a dedicated, user‑friendly IDE or compiler for the Spectrum Next, but existing tools either lack platform support, are too low‑level, or provide insufficient debugging and integration features."
+   "summary": "Developers need a dedicated IDE or compiler that supports Spectrum Next’s architecture, but existing tools either target older Spectrum models or lack the necessary Next-specific features, leaving them unable to efficiently write, debug, and deploy software for the platform."
   },
   {
    "id": "32db5181",
@@ -228,11 +253,11 @@
      "url": "https://news.ycombinator.com/item?id=51052041"
     }
    ],
-   "score": 1.441,
+   "score": 1.374,
    "sources": [
     "hn"
    ],
-   "summary": "Users want a built‑in way to verify downloaded data against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
+   "summary": "Users want a built‑in way to verify downloaded files against a known hash, but curl currently lacks a dedicated option, forcing them to use external tools or custom scripts."
   },
   {
    "id": "01454978",
@@ -253,7 +278,7 @@
      "url": "https://news.ycombinator.com/item?id=51046276"
     }
    ],
-   "score": 1.402,
+   "score": 1.337,
    "sources": [
     "hn"
    ],
@@ -278,7 +303,7 @@
      "url": "https://news.ycombinator.com/item?id=51037715"
     }
    ],
-   "score": 1.36,
+   "score": 1.297,
    "sources": [
     "hn"
    ],
@@ -303,17 +328,17 @@
      "url": "https://news.ycombinator.com/item?id=51027950"
     }
    ],
-   "score": 1.31,
+   "score": 1.249,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most relevant comments hidden."
+   "summary": "Users want to view comments ordered by upvotes to find the most valuable replies, but current platforms only sort by date or show a random order, leaving the most helpful comments hidden."
   },
   {
    "id": "0f6d44ef",
    "last_seen": "2026-12-23T14:22:07Z",
    "mentions": 1,
-   "name": "Run self-hosted Hermes via CLI",
+   "name": "Self-hosted Hermes CLI usage",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -328,11 +353,11 @@
      "url": "https://news.ycombinator.com/item?id=51023425"
     }
    ],
-   "score": 1.295,
+   "score": 1.235,
    "sources": [
     "hn"
    ],
-   "summary": "Users want to launch and manage a self-hosted Hermes instance directly from the command line, but existing tools only provide a web UI or require complex Docker setups, leaving no straightforward CLI workflow."
+   "summary": "Users want to run Hermes locally from the command line, but existing solutions only provide a web interface or require complex Docker setups, leaving no straightforward CLI method."
   },
   {
    "id": "1eb59474",
@@ -353,17 +378,17 @@
      "url": "https://news.ycombinator.com/item?id=50889455"
     }
    ],
-   "score": 1.241,
+   "score": 1.184,
    "sources": [
     "hn"
    ],
-   "summary": "Users want an open-source mobile operating system that natively integrates AI agents for seamless automation, but existing OSes either lack built-in agent support or are proprietary, limiting customization and privacy."
+   "summary": "Users want an open‑source mobile operating system that natively supports AI agents, but current OSes are closed, lack agent integration, or force proprietary solutions."
   },
   {
    "id": "3b58a7ab",
    "last_seen": "2026-12-26T14:33:08Z",
    "mentions": 1,
-   "name": "Android 3D PDF reader lacking",
+   "name": "Missing Android 3D PDF reader",
    "pain": 1.0,
    "pay_signal": true,
    "people": 1,
@@ -378,17 +403,17 @@
      "url": "https://news.ycombinator.com/item?id=51061454"
     }
    ],
-   "score": 1.127,
+   "score": 1.075,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable Android app to view interactive 3D PDFs, but current options either don't support 3D models, crash, or have poor performance."
+   "summary": "Users need a reliable Android app to view and interact with 3D PDFs, but current options either lack full functionality, are unavailable, or provide a poor user experience."
   },
   {
    "id": "4ddeec71",
    "last_seen": "2026-12-19T10:30:34Z",
    "mentions": 1,
-   "name": "Volunteer Kanban board for open models",
+   "name": "Volunteer Kanban for open model projects",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -403,11 +428,36 @@
      "url": "https://news.ycombinator.com/item?id=50963675"
     }
    ],
-   "score": 1.054,
+   "score": 1.005,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a collaborative board to track and coordinate volunteer tasks for open model projects, but current tools lack integration with open model workflows and volunteer management features."
+   "summary": "Volunteers need a dedicated Kanban board that tracks tasks, model versions, and community collaboration for open model initiatives, but existing generic tools lack these specialized features."
+  },
+  {
+   "id": "193eff5c",
+   "last_seen": "2027-01-02T05:17:41Z",
+   "mentions": 1,
+   "name": "Track photo view frequency in album app",
+   "pain": 1.0,
+   "pay_signal": false,
+   "people": 1,
+   "quotes": [
+    {
+     "author": "itake",
+     "author_url": "https://news.ycombinator.com/user?id=itake",
+     "date": "2027-01-02T05:17:41Z",
+     "site": "Hacker News",
+     "source": "hn",
+     "text": "I wish there was a photo album app that paid attention to how often I viewed a photo.",
+     "url": "https://news.ycombinator.com/item?id=51156578"
+    }
+   ],
+   "score": 0.994,
+   "sources": [
+    "hn"
+   ],
+   "summary": "Users want to see how often each photo is viewed, but current photo‑album apps lack granular view counters or analytics to provide that insight."
   },
   {
    "id": "0d061fbf",
@@ -428,7 +478,7 @@
      "url": "https://news.ycombinator.com/item?id=50960547"
     }
    ],
-   "score": 1.036,
+   "score": 0.988,
    "sources": [
     "hn"
    ],
@@ -438,7 +488,7 @@
    "id": "1d22023a",
    "last_seen": "2026-12-18T21:12:50Z",
    "mentions": 1,
-   "name": "Metric for model intelligence per second",
+   "name": "Model intelligence per second metric",
    "pain": 2.0,
    "pay_signal": false,
    "people": 1,
@@ -453,69 +503,19 @@
      "url": "https://news.ycombinator.com/item?id=50957359"
     }
    ],
-   "score": 1.026,
+   "score": 0.978,
    "sources": [
     "hn"
    ],
-   "summary": "Users need a reliable way to evaluate a model’s intelligence relative to its processing speed, but existing benchmarks focus on either accuracy or latency alone and fail to combine both dimensions."
-  },
-  {
-   "id": "eca0487d",
-   "last_seen": "2026-12-18T18:09:25Z",
-   "mentions": 1,
-   "name": "Maps app lacking Android Auto compatibility",
-   "pain": 2.0,
-   "pay_signal": false,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "imzadi",
-     "author_url": "https://news.ycombinator.com/user?id=imzadi",
-     "date": "2026-12-18T18:09:25Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I use magic earth for maps. It's decent but I wish there was something better that also worked with android auto.",
-     "url": "https://news.ycombinator.com/item?id=50955057"
-    }
-   ],
-   "score": 1.019,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Users need a reliable navigation app that fully supports Android Auto, but existing options either fail to integrate smoothly or provide incomplete features."
-  },
-  {
-   "id": "16dbfa15",
-   "last_seen": "2026-12-10T10:00:26Z",
-   "mentions": 1,
-   "name": "CMS lacking git workflow for non-engineers",
-   "pain": 2.0,
-   "pay_signal": true,
-   "people": 1,
-   "quotes": [
-    {
-     "author": "figassis",
-     "author_url": "https://news.ycombinator.com/user?id=figassis",
-     "date": "2026-12-10T10:00:26Z",
-     "site": "Hacker News",
-     "source": "hn",
-     "text": "I'm an engineer building most of my tools. I would pay for this to have a stable system where I don't have to pay the cognitive load of building, to use it. Also, I hate WP with a passion. Today I self host Ghost. It's good, I have no…",
-     "url": "https://news.ycombinator.com/item?id=50835940"
-    }
-   ],
-   "score": 1.012,
-   "sources": [
-    "hn"
-   ],
-   "summary": "Non-engineers need a CMS that supports git-based version control, but existing solutions either require technical setup or lack seamless integration, leaving them unable to manage content revisions efficiently."
+   "summary": "Users want a reliable way to quantify a model’s intelligence output over time, but existing benchmarks focus on accuracy or speed alone and don’t combine both into a single, robust metric."
   }
  ],
  "stats": {
-  "needs_found": 153,
+  "needs_found": 155,
   "needs_in_window": 45,
-  "posts_classified": 321,
+  "posts_classified": 325,
   "problems_in_window": 44
  },
- "updated_at": "2027-01-01T09:00:00Z",
+ "updated_at": "2027-01-02T08:00:00Z",
  "window_days": 30
 }

@@ -1853,6 +1853,30 @@
   "pay_signal": false,
   "problem": ""
  },
+ "hn:51148848": {
+  "is_need": true,
+  "pain": 2,
+  "pay_signal": true,
+  "problem": "Automated cleaning robot to replace human cleaner"
+ },
+ "hn:51156165": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
+ "hn:51156578": {
+  "is_need": true,
+  "pain": 1,
+  "pay_signal": false,
+  "problem": "Photo album app tracking view frequency"
+ },
+ "hn:51156780": {
+  "is_need": false,
+  "pain": 0,
+  "pay_signal": false,
+  "problem": ""
+ },
  "se:stackoverflow:80006700": {
   "is_need": true,
   "pain": 2,
